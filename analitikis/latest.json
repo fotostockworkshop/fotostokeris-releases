@@ -1,20 +1,32 @@
 {
   "test": {
-    "version": "0.3.1-test121",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test121.zip",
-    "sha256": "9ccaab95f6d247625bf84f95fa76ece48e5abb7dfbda58c55d48f08712c4e1ed",
-    "size": 11022054,
-    "date": "2026-11-26",
+    "version": "0.3.1-test122",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test122.zip",
+    "sha256": "9ad8a3e5f20a84fac067f5f7cbd845056025511a3221814f9ca970766d015b78",
+    "size": 11022691,
+    "date": "2026-12-01",
     "notes": {
       "lv": [
-        "Shutterstock: atceltās pārdošanas (korekcijas, piem. −1 / −$0.10) vairs nepaliek sadaļā “Pārdošanas” — dienas, kur kopsumma atšķiras, tiek pārlasītas. Earning pools ienākumi “Citos ienākumos” ar saprotamu nosaukumu. Zaļā josla: ja iestrēgušās aģentūras tiek palaistas no jauna, jau atjaunoto aģentūru jaunās pārdošanas vairs nepazūd."
+        "Izlabota kļūda “Cannot access 'mName' before initialization” sadaļās Izmaksas un Pārdošanas (parādījās, kad prognozē ir aģentūra ar norādi “par mēnesi …”, piem. Alamy)."
       ],
       "en": [
-        "Shutterstock: atceltās pārdošanas (korekcijas, piem. −1 / −$0.10) vairs nepaliek sadaļā “Pārdošanas” — dienas, kur kopsumma atšķiras, tiek pārlasītas. Earning pools ienākumi “Citos ienākumos” ar saprotamu nosaukumu. Zaļā josla: ja iestrēgušās aģentūras tiek palaistas no jauna, jau atjaunoto aģentūru jaunās pārdošanas vairs nepazūd."
+        "Izlabota kļūda “Cannot access 'mName' before initialization” sadaļās Izmaksas un Pārdošanas (parādījās, kad prognozē ir aģentūra ar norādi “par mēnesi …”, piem. Alamy)."
       ]
     }
   },
   "history": [
+    {
+      "version": "0.3.1-test122",
+      "date": "2026-12-01",
+      "notes": {
+        "lv": [
+          "Izlabota kļūda “Cannot access 'mName' before initialization” sadaļās Izmaksas un Pārdošanas (parādījās, kad prognozē ir aģentūra ar norādi “par mēnesi …”, piem. Alamy)."
+        ],
+        "en": [
+          "Izlabota kļūda “Cannot access 'mName' before initialization” sadaļās Izmaksas un Pārdošanas (parādījās, kad prognozē ir aģentūra ar norādi “par mēnesi …”, piem. Alamy)."
+        ]
+      }
+    },
     {
       "version": "0.3.1-test121",
       "date": "2026-11-26",
@@ -516,20 +528,6 @@
         "en": [
           "Pixta: 2026. gada janvāra–augusta pārdošanas vairs nav dubultā (pēc lasīšanas maiņas 11.11. vecie ieraksti palika blakus jaunajiem) — summas Pārskatā, Pārdošanās, salīdzinājumā, Labākajās un Kolekcijās kļūst pareizas pēc nākamās Pixta atjaunošanas. Izmaksas nemainās.",
           "Pārdošanas: skaidrojums virs saraksta tagad konkrēts — pa aģentūrām un iemesliem (piem. “Ingram: rāda tikai mēneša kopsummu ($9.52) — pārdošanas pa bildēm nav pieejamas”)."
-        ]
-      }
-    },
-    {
-      "version": "0.3.1-test82",
-      "date": "2026-11-18",
-      "notes": {
-        "lv": [
-          "Depositphotos: “RSM Subscription” (abonementu ieņēmumu daļa, Depositphotos to ieraksta ar nākamā mēneša 1. datumu) tagad ieskaitīta mēnesī, par kuru tā ir — iepriekšējā mēneša pēdējā dienā (arī jau saglabātās). Aģentūru salīdzinājums sakrīt ar pārdošanu sarakstu un izmaksām.",
-          "Pārdošanas: skaidrojumā virs saraksta starp ienākumiem bez konkrētas bildes minēta arī Depositphotos “RSM Subscription”."
-        ],
-        "en": [
-          "Depositphotos: “RSM Subscription” (abonementu ieņēmumu daļa, Depositphotos to ieraksta ar nākamā mēneša 1. datumu) tagad ieskaitīta mēnesī, par kuru tā ir — iepriekšējā mēneša pēdējā dienā (arī jau saglabātās). Aģentūru salīdzinājums sakrīt ar pārdošanu sarakstu un izmaksām.",
-          "Pārdošanas: skaidrojumā virs saraksta starp ienākumiem bez konkrētas bildes minēta arī Depositphotos “RSM Subscription”."
         ]
       }
     }
