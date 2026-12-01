@@ -1,20 +1,32 @@
 {
   "test": {
-    "version": "0.3.1-test123",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test123.zip",
-    "sha256": "6589d8389d9b438622d53b5f53f86aca8fe9d0aa6a1039afdcff2580e43c73de",
-    "size": 11023502,
+    "version": "0.3.1-test124",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test124.zip",
+    "sha256": "2141af5cca7e4519eea005186b7b9904080815736ff1818f43f67f5164dd0c0c",
+    "size": 11024326,
     "date": "2026-12-01",
     "notes": {
       "lv": [
-        "Envato Elements: mēneša sākumā (pēc iepriekšējās izmaksas Envato atlikums ir $0.00) nākamā izmaksa vairs nepazūd — līdz 15. datumam to ņem no aizpagājušā mēneša ienākumiem (piem., 15.12. — oktobra ienākumi), un tā aug līdzi, kamēr Envato pievieno mēneša pēdējās dienas."
+        "Magnific: šī mēneša izmaksu prognozē tagad ir arī tad, ja jaunais rēķins (4. datumā) vēl nav izrakstīts — aprēķinātais neto pēc nodokļa no nobriedušajiem mēnešiem, ja tas ir virs €50 minimuma (pēc 4. datuma — īstā rēķina summa)."
       ],
       "en": [
-        "Envato Elements: mēneša sākumā (pēc iepriekšējās izmaksas Envato atlikums ir $0.00) nākamā izmaksa vairs nepazūd — līdz 15. datumam to ņem no aizpagājušā mēneša ienākumiem (piem., 15.12. — oktobra ienākumi), un tā aug līdzi, kamēr Envato pievieno mēneša pēdējās dienas."
+        "Magnific: šī mēneša izmaksu prognozē tagad ir arī tad, ja jaunais rēķins (4. datumā) vēl nav izrakstīts — aprēķinātais neto pēc nodokļa no nobriedušajiem mēnešiem, ja tas ir virs €50 minimuma (pēc 4. datuma — īstā rēķina summa)."
       ]
     }
   },
   "history": [
+    {
+      "version": "0.3.1-test124",
+      "date": "2026-12-01",
+      "notes": {
+        "lv": [
+          "Magnific: šī mēneša izmaksu prognozē tagad ir arī tad, ja jaunais rēķins (4. datumā) vēl nav izrakstīts — aprēķinātais neto pēc nodokļa no nobriedušajiem mēnešiem, ja tas ir virs €50 minimuma (pēc 4. datuma — īstā rēķina summa)."
+        ],
+        "en": [
+          "Magnific: šī mēneša izmaksu prognozē tagad ir arī tad, ja jaunais rēķins (4. datumā) vēl nav izrakstīts — aprēķinātais neto pēc nodokļa no nobriedušajiem mēnešiem, ja tas ir virs €50 minimuma (pēc 4. datuma — īstā rēķina summa)."
+        ]
+      }
+    },
     {
       "version": "0.3.1-test123",
       "date": "2026-12-01",
@@ -514,18 +526,6 @@
         ],
         "en": [
           "Mac — izmēģinājums: Iestatījumos “Pārlūks aģentūrām (Mac)” → “Chromium pārlūks”. Aģentūru lapas atver iebūvēts Chromium, kas saglabā ielogošanos un “uzticamo ierīci” starp atjaunošanām — retāk jāievada drošības kodi. Bibliotēkas (~200 MB) uzstāda poga iestatījumos; pirmajā reizē katrā aģentūrā jāielogojas no jauna. Izslēdzot vai ja Chromium neizdodas palaist — esošais pārlūks."
-        ]
-      }
-    },
-    {
-      "version": "0.3.1-test84",
-      "date": "2026-11-18",
-      "notes": {
-        "lv": [
-          "Pixta: dublikāti 2026. gadā tiek izdzēsti pilnībā — šī gada Pixta pārdošanas ir tikai tās, ko Pixta rāda sarakstā “View all” (test83 neatpazina senākos ierakstus). Pēc nākamās Pixta atjaunošanas."
-        ],
-        "en": [
-          "Pixta: dublikāti 2026. gadā tiek izdzēsti pilnībā — šī gada Pixta pārdošanas ir tikai tās, ko Pixta rāda sarakstā “View all” (test83 neatpazina senākos ierakstus). Pēc nākamās Pixta atjaunošanas."
         ]
       }
     }
