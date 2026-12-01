@@ -1,20 +1,32 @@
 {
   "test": {
-    "version": "0.3.1-test122",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test122.zip",
-    "sha256": "9ad8a3e5f20a84fac067f5f7cbd845056025511a3221814f9ca970766d015b78",
-    "size": 11022691,
+    "version": "0.3.1-test123",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test123.zip",
+    "sha256": "6589d8389d9b438622d53b5f53f86aca8fe9d0aa6a1039afdcff2580e43c73de",
+    "size": 11023502,
     "date": "2026-12-01",
     "notes": {
       "lv": [
-        "Izlabota kļūda “Cannot access 'mName' before initialization” sadaļās Izmaksas un Pārdošanas (parādījās, kad prognozē ir aģentūra ar norādi “par mēnesi …”, piem. Alamy)."
+        "Envato Elements: mēneša sākumā (pēc iepriekšējās izmaksas Envato atlikums ir $0.00) nākamā izmaksa vairs nepazūd — līdz 15. datumam to ņem no aizpagājušā mēneša ienākumiem (piem., 15.12. — oktobra ienākumi), un tā aug līdzi, kamēr Envato pievieno mēneša pēdējās dienas."
       ],
       "en": [
-        "Izlabota kļūda “Cannot access 'mName' before initialization” sadaļās Izmaksas un Pārdošanas (parādījās, kad prognozē ir aģentūra ar norādi “par mēnesi …”, piem. Alamy)."
+        "Envato Elements: mēneša sākumā (pēc iepriekšējās izmaksas Envato atlikums ir $0.00) nākamā izmaksa vairs nepazūd — līdz 15. datumam to ņem no aizpagājušā mēneša ienākumiem (piem., 15.12. — oktobra ienākumi), un tā aug līdzi, kamēr Envato pievieno mēneša pēdējās dienas."
       ]
     }
   },
   "history": [
+    {
+      "version": "0.3.1-test123",
+      "date": "2026-12-01",
+      "notes": {
+        "lv": [
+          "Envato Elements: mēneša sākumā (pēc iepriekšējās izmaksas Envato atlikums ir $0.00) nākamā izmaksa vairs nepazūd — līdz 15. datumam to ņem no aizpagājušā mēneša ienākumiem (piem., 15.12. — oktobra ienākumi), un tā aug līdzi, kamēr Envato pievieno mēneša pēdējās dienas."
+        ],
+        "en": [
+          "Envato Elements: mēneša sākumā (pēc iepriekšējās izmaksas Envato atlikums ir $0.00) nākamā izmaksa vairs nepazūd — līdz 15. datumam to ņem no aizpagājušā mēneša ienākumiem (piem., 15.12. — oktobra ienākumi), un tā aug līdzi, kamēr Envato pievieno mēneša pēdējās dienas."
+        ]
+      }
+    },
     {
       "version": "0.3.1-test122",
       "date": "2026-12-01",
@@ -514,20 +526,6 @@
         ],
         "en": [
           "Pixta: dublikāti 2026. gadā tiek izdzēsti pilnībā — šī gada Pixta pārdošanas ir tikai tās, ko Pixta rāda sarakstā “View all” (test83 neatpazina senākos ierakstus). Pēc nākamās Pixta atjaunošanas."
-        ]
-      }
-    },
-    {
-      "version": "0.3.1-test83",
-      "date": "2026-11-18",
-      "notes": {
-        "lv": [
-          "Pixta: 2026. gada janvāra–augusta pārdošanas vairs nav dubultā (pēc lasīšanas maiņas 11.11. vecie ieraksti palika blakus jaunajiem) — summas Pārskatā, Pārdošanās, salīdzinājumā, Labākajās un Kolekcijās kļūst pareizas pēc nākamās Pixta atjaunošanas. Izmaksas nemainās.",
-          "Pārdošanas: skaidrojums virs saraksta tagad konkrēts — pa aģentūrām un iemesliem (piem. “Ingram: rāda tikai mēneša kopsummu ($9.52) — pārdošanas pa bildēm nav pieejamas”)."
-        ],
-        "en": [
-          "Pixta: 2026. gada janvāra–augusta pārdošanas vairs nav dubultā (pēc lasīšanas maiņas 11.11. vecie ieraksti palika blakus jaunajiem) — summas Pārskatā, Pārdošanās, salīdzinājumā, Labākajās un Kolekcijās kļūst pareizas pēc nākamās Pixta atjaunošanas. Izmaksas nemainās.",
-          "Pārdošanas: skaidrojums virs saraksta tagad konkrēts — pa aģentūrām un iemesliem (piem. “Ingram: rāda tikai mēneša kopsummu ($9.52) — pārdošanas pa bildēm nav pieejamas”)."
         ]
       }
     }
