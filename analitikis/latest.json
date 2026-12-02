@@ -1,20 +1,32 @@
 {
   "test": {
-    "version": "0.3.1-test124",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test124.zip",
-    "sha256": "2141af5cca7e4519eea005186b7b9904080815736ff1818f43f67f5164dd0c0c",
-    "size": 11024326,
-    "date": "2026-12-01",
+    "version": "0.3.1-test125",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test125.zip",
+    "sha256": "ca7df957e3d9cbbc4306df1f52117af0d6ad268ca0c7c87839c6821e5d40ba5f",
+    "size": 11029739,
+    "date": "2026-12-02",
     "notes": {
       "lv": [
-        "Magnific: šī mēneša izmaksu prognozē tagad ir arī tad, ja jaunais rēķins (4. datumā) vēl nav izrakstīts — aprēķinātais neto pēc nodokļa no nobriedušajiem mēnešiem, ja tas ir virs €50 minimuma (pēc 4. datuma — īstā rēķina summa)."
+        "Manas bildes aģentūrās: filtrs pa mēnešiem/gadiem/visu vēsturi un aģentūrām (pēc iesniegšanas dienas aģentūrā) — saraksts vairs neizstiepjas garš; pie komplekta — iesniegšanas diena. Tabulas apakšā: “Novembris 2026: iesniegti X sūtījumi, Y bildes (ED a, RF b) · nopelnīts $Z no šiem sūtījumiem” (izvēlētai aģentūrai — tikai tās dati)."
       ],
       "en": [
-        "Magnific: šī mēneša izmaksu prognozē tagad ir arī tad, ja jaunais rēķins (4. datumā) vēl nav izrakstīts — aprēķinātais neto pēc nodokļa no nobriedušajiem mēnešiem, ja tas ir virs €50 minimuma (pēc 4. datuma — īstā rēķina summa)."
+        "Manas bildes aģentūrās: filtrs pa mēnešiem/gadiem/visu vēsturi un aģentūrām (pēc iesniegšanas dienas aģentūrā) — saraksts vairs neizstiepjas garš; pie komplekta — iesniegšanas diena. Tabulas apakšā: “Novembris 2026: iesniegti X sūtījumi, Y bildes (ED a, RF b) · nopelnīts $Z no šiem sūtījumiem” (izvēlētai aģentūrai — tikai tās dati)."
       ]
     }
   },
   "history": [
+    {
+      "version": "0.3.1-test125",
+      "date": "2026-12-02",
+      "notes": {
+        "lv": [
+          "Manas bildes aģentūrās: filtrs pa mēnešiem/gadiem/visu vēsturi un aģentūrām (pēc iesniegšanas dienas aģentūrā) — saraksts vairs neizstiepjas garš; pie komplekta — iesniegšanas diena. Tabulas apakšā: “Novembris 2026: iesniegti X sūtījumi, Y bildes (ED a, RF b) · nopelnīts $Z no šiem sūtījumiem” (izvēlētai aģentūrai — tikai tās dati)."
+        ],
+        "en": [
+          "Manas bildes aģentūrās: filtrs pa mēnešiem/gadiem/visu vēsturi un aģentūrām (pēc iesniegšanas dienas aģentūrā) — saraksts vairs neizstiepjas garš; pie komplekta — iesniegšanas diena. Tabulas apakšā: “Novembris 2026: iesniegti X sūtījumi, Y bildes (ED a, RF b) · nopelnīts $Z no šiem sūtījumiem” (izvēlētai aģentūrai — tikai tās dati)."
+        ]
+      }
+    },
     {
       "version": "0.3.1-test124",
       "date": "2026-12-01",
@@ -514,18 +526,6 @@
         ],
         "en": [
           "Iestatījumos parādās “Pārlūks aģentūrām (Mac)” ar Chromium izvēli un uzstādīšanas pogu (test85 tā kļūdas dēļ nebija redzama)."
-        ]
-      }
-    },
-    {
-      "version": "0.3.1-test85",
-      "date": "2026-11-19",
-      "notes": {
-        "lv": [
-          "Mac — izmēģinājums: Iestatījumos “Pārlūks aģentūrām (Mac)” → “Chromium pārlūks”. Aģentūru lapas atver iebūvēts Chromium, kas saglabā ielogošanos un “uzticamo ierīci” starp atjaunošanām — retāk jāievada drošības kodi. Bibliotēkas (~200 MB) uzstāda poga iestatījumos; pirmajā reizē katrā aģentūrā jāielogojas no jauna. Izslēdzot vai ja Chromium neizdodas palaist — esošais pārlūks."
-        ],
-        "en": [
-          "Mac — izmēģinājums: Iestatījumos “Pārlūks aģentūrām (Mac)” → “Chromium pārlūks”. Aģentūru lapas atver iebūvēts Chromium, kas saglabā ielogošanos un “uzticamo ierīci” starp atjaunošanām — retāk jāievada drošības kodi. Bibliotēkas (~200 MB) uzstāda poga iestatījumos; pirmajā reizē katrā aģentūrā jāielogojas no jauna. Izslēdzot vai ja Chromium neizdodas palaist — esošais pārlūks."
         ]
       }
     }
