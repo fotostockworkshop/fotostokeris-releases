@@ -1,20 +1,32 @@
 {
   "test": {
-    "version": "0.3.1-test125",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test125.zip",
-    "sha256": "ca7df957e3d9cbbc4306df1f52117af0d6ad268ca0c7c87839c6821e5d40ba5f",
-    "size": 11029739,
+    "version": "0.3.1-test126",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test126.zip",
+    "sha256": "92527c5b288f65745c0ad80b5334ef7752ff910f93f68cbfeb5d2199135dee08",
+    "size": 11031038,
     "date": "2026-12-02",
     "notes": {
       "lv": [
-        "Manas bildes aģentūrās: filtrs pa mēnešiem/gadiem/visu vēsturi un aģentūrām (pēc iesniegšanas dienas aģentūrā) — saraksts vairs neizstiepjas garš; pie komplekta — iesniegšanas diena. Tabulas apakšā: “Novembris 2026: iesniegti X sūtījumi, Y bildes (ED a, RF b) · nopelnīts $Z no šiem sūtījumiem” (izvēlētai aģentūrai — tikai tās dati)."
+        "Manas bildes aģentūrās: komplekta iesniegšanas diena ir datums komplekta nosaukumā (Submit diena) — aģentūras savā laika joslā (Londona, ASV) rakstīja dienu agrāk, tāpēc 1. decembra komplekti bija novembrī. Aģentūras datums tiek ņemts tikai, ja tas ir vēlāks."
       ],
       "en": [
-        "Manas bildes aģentūrās: filtrs pa mēnešiem/gadiem/visu vēsturi un aģentūrām (pēc iesniegšanas dienas aģentūrā) — saraksts vairs neizstiepjas garš; pie komplekta — iesniegšanas diena. Tabulas apakšā: “Novembris 2026: iesniegti X sūtījumi, Y bildes (ED a, RF b) · nopelnīts $Z no šiem sūtījumiem” (izvēlētai aģentūrai — tikai tās dati)."
+        "Manas bildes aģentūrās: komplekta iesniegšanas diena ir datums komplekta nosaukumā (Submit diena) — aģentūras savā laika joslā (Londona, ASV) rakstīja dienu agrāk, tāpēc 1. decembra komplekti bija novembrī. Aģentūras datums tiek ņemts tikai, ja tas ir vēlāks."
       ]
     }
   },
   "history": [
+    {
+      "version": "0.3.1-test126",
+      "date": "2026-12-02",
+      "notes": {
+        "lv": [
+          "Manas bildes aģentūrās: komplekta iesniegšanas diena ir datums komplekta nosaukumā (Submit diena) — aģentūras savā laika joslā (Londona, ASV) rakstīja dienu agrāk, tāpēc 1. decembra komplekti bija novembrī. Aģentūras datums tiek ņemts tikai, ja tas ir vēlāks."
+        ],
+        "en": [
+          "Manas bildes aģentūrās: komplekta iesniegšanas diena ir datums komplekta nosaukumā (Submit diena) — aģentūras savā laika joslā (Londona, ASV) rakstīja dienu agrāk, tāpēc 1. decembra komplekti bija novembrī. Aģentūras datums tiek ņemts tikai, ja tas ir vēlāks."
+        ]
+      }
+    },
     {
       "version": "0.3.1-test125",
       "date": "2026-12-02",
@@ -514,18 +526,6 @@
         ],
         "en": [
           "Chromium pārlūks (Mac, izmēģinājums): vairs neavarē, ja aģentūras lapa (piem. Shutterstock) prasa atļauju — atbild “nē”; kļūdas pārlūkā raksta žurnālā, nevis aptur procesu; Chromium neaiztiek sistēmas atslēgu krātuvi (macOS “Data Access Blocked”). Ja Chromium tomēr avarē — nākamreiz automātiski esošais pārlūks."
-        ]
-      }
-    },
-    {
-      "version": "0.3.1-test86",
-      "date": "2026-11-19",
-      "notes": {
-        "lv": [
-          "Iestatījumos parādās “Pārlūks aģentūrām (Mac)” ar Chromium izvēli un uzstādīšanas pogu (test85 tā kļūdas dēļ nebija redzama)."
-        ],
-        "en": [
-          "Iestatījumos parādās “Pārlūks aģentūrām (Mac)” ar Chromium izvēli un uzstādīšanas pogu (test85 tā kļūdas dēļ nebija redzama)."
         ]
       }
     }
