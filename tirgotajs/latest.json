@@ -1,24 +1,32 @@
 {
   "test": {
-    "version": "0.1.0-test49",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/tirgotajs/tirgotajs-0.1.0-test49.zip",
-    "sha256": "c9d1461513c4b80e5770cc96d71b5426d7cf40dccc36a0052fd9d3f32e0c972c",
-    "size": 6905166,
-    "date": "2026-11-27",
+    "version": "0.1.0-test50",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/tirgotajs/tirgotajs-0.1.0-test50.zip",
+    "sha256": "7e1e1ab682731b504c71bd3d867e4fcdce6f51f8fccc8a8de306adf35aeeb8ab",
+    "size": 6906149,
+    "date": "2026-12-02",
     "notes": {
       "lv": [
-        "Bilde, ar roku pārvietota uz cita komplekta mapi, pārceļas arī sarakstā.",
-        "Brīdinājums par jauktu kategoriju komplektā.",
-        "Labots: manifestā trūka bildes → komplekts \"daļēji iesniegts\"."
+        "Komplekta punktiņš: augšupielādētās (jāspiež Submit) rāda pirms \"jau aģentūrā\"."
       ],
       "en": [
-        "Bilde, ar roku pārvietota uz cita komplekta mapi, pārceļas arī sarakstā.",
-        "Brīdinājums par jauktu kategoriju komplektā.",
-        "Labots: manifestā trūka bildes → komplekts \"daļēji iesniegts\"."
+        "Komplekta punktiņš: augšupielādētās (jāspiež Submit) rāda pirms \"jau aģentūrā\"."
       ]
     }
   },
   "history": [
+    {
+      "version": "0.1.0-test50",
+      "date": "2026-12-02",
+      "notes": {
+        "lv": [
+          "Komplekta punktiņš: augšupielādētās (jāspiež Submit) rāda pirms \"jau aģentūrā\"."
+        ],
+        "en": [
+          "Komplekta punktiņš: augšupielādētās (jāspiež Submit) rāda pirms \"jau aģentūrā\"."
+        ]
+      }
+    },
     {
       "version": "0.1.0-test49",
       "date": "2026-11-27",
@@ -582,22 +590,6 @@
           "Pieslēgumi: \"Saglabāt\" saglabā visu, sftp:// netraucē, pārbaudē iemesls, Adobe ID atgādinājums, \"mape serverī\", kļūdas žurnālā.",
           "Zoonar un Ingram; Depositphotos/Magnific/Zoonar serveri; Ingram — bez ED/EDI, atstarpes → \"_\".",
           "Windows: mapes izvēles logs priekšā (core — visiem moduļiem)."
-        ]
-      }
-    },
-    {
-      "version": "0.1.0-test10",
-      "date": "2026-11-04",
-      "notes": {
-        "lv": [
-          "Komplektus pārvieto uz komplektu mapi (OneDrive): poga \"Pārvietot uz STOCK\" → `<gads>/<MM-mēn>/<nedēļa>/<KAT-tēma-N>` ar komplekta manifestu; viena mape visām aģentūrām; drošā pārvietošana; RAW paliek. Poga \"Mape aģentūrai\" noņemta.",
-          "Komplektu sarakstā katrai aģentūrai: ✓ iesniegts (datums) / daļēji / ⇡ augšupielādēts / nav / neder; pieņemtās un noraidītās; kolonna \"Kur\".",
-          "Uzskaite ar vēsturi (komplekts, laiks, iepriekšējās atzīmes)."
-        ],
-        "en": [
-          "Komplektus pārvieto uz komplektu mapi (OneDrive): poga \"Pārvietot uz STOCK\" → `<gads>/<MM-mēn>/<nedēļa>/<KAT-tēma-N>` ar komplekta manifestu; viena mape visām aģentūrām; drošā pārvietošana; RAW paliek. Poga \"Mape aģentūrai\" noņemta.",
-          "Komplektu sarakstā katrai aģentūrai: ✓ iesniegts (datums) / daļēji / ⇡ augšupielādēts / nav / neder; pieņemtās un noraidītās; kolonna \"Kur\".",
-          "Uzskaite ar vēsturi (komplekts, laiks, iepriekšējās atzīmes)."
         ]
       }
     }
