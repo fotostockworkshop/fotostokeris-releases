@@ -1,20 +1,32 @@
 {
   "test": {
-    "version": "0.3.1-test126",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test126.zip",
-    "sha256": "92527c5b288f65745c0ad80b5334ef7752ff910f93f68cbfeb5d2199135dee08",
-    "size": 11031038,
-    "date": "2026-12-02",
+    "version": "0.3.1-test127",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test127.zip",
+    "sha256": "fccba478ac70352a75dcbd437e850a3942b48ec365ddf02787505195559c87b5",
+    "size": 11014689,
+    "date": "2026-12-04",
     "notes": {
       "lv": [
-        "Manas bildes aģentūrās: komplekta iesniegšanas diena ir datums komplekta nosaukumā (Submit diena) — aģentūras savā laika joslā (Londona, ASV) rakstīja dienu agrāk, tāpēc 1. decembra komplekti bija novembrī. Aģentūras datums tiek ņemts tikai, ja tas ir vēlāks."
+        "Magnific: ja gaidošais rēķins ir zem €50 minimuma (piem., €36.33), tas pāriet nākamajā rēķinā — tagad “pieejams” rāda nākamā rēķina summu kopā ar to (piem., ~€60), un tabulā rakstīts “varēs izmaksāt pēc apstiprināšanas”, nevis “var izmaksāt”."
       ],
       "en": [
-        "Manas bildes aģentūrās: komplekta iesniegšanas diena ir datums komplekta nosaukumā (Submit diena) — aģentūras savā laika joslā (Londona, ASV) rakstīja dienu agrāk, tāpēc 1. decembra komplekti bija novembrī. Aģentūras datums tiek ņemts tikai, ja tas ir vēlāks."
+        "Magnific: ja gaidošais rēķins ir zem €50 minimuma (piem., €36.33), tas pāriet nākamajā rēķinā — tagad “pieejams” rāda nākamā rēķina summu kopā ar to (piem., ~€60), un tabulā rakstīts “varēs izmaksāt pēc apstiprināšanas”, nevis “var izmaksāt”."
       ]
     }
   },
   "history": [
+    {
+      "version": "0.3.1-test127",
+      "date": "2026-12-04",
+      "notes": {
+        "lv": [
+          "Magnific: ja gaidošais rēķins ir zem €50 minimuma (piem., €36.33), tas pāriet nākamajā rēķinā — tagad “pieejams” rāda nākamā rēķina summu kopā ar to (piem., ~€60), un tabulā rakstīts “varēs izmaksāt pēc apstiprināšanas”, nevis “var izmaksāt”."
+        ],
+        "en": [
+          "Magnific: ja gaidošais rēķins ir zem €50 minimuma (piem., €36.33), tas pāriet nākamajā rēķinā — tagad “pieejams” rāda nākamā rēķina summu kopā ar to (piem., ~€60), un tabulā rakstīts “varēs izmaksāt pēc apstiprināšanas”, nevis “var izmaksāt”."
+        ]
+      }
+    },
     {
       "version": "0.3.1-test126",
       "date": "2026-12-02",
@@ -514,18 +526,6 @@
         ],
         "en": [
           "Chromium pārlūks (Mac, izmēģinājums): piesakās ar savu īsto Chrome versiju (agrāk izdomāta “Chrome 130”, ko Shutterstock un Ingram robotu aizsardzība uzskatīja par aizdomīgu)."
-        ]
-      }
-    },
-    {
-      "version": "0.3.1-test87",
-      "date": "2026-11-19",
-      "notes": {
-        "lv": [
-          "Chromium pārlūks (Mac, izmēģinājums): vairs neavarē, ja aģentūras lapa (piem. Shutterstock) prasa atļauju — atbild “nē”; kļūdas pārlūkā raksta žurnālā, nevis aptur procesu; Chromium neaiztiek sistēmas atslēgu krātuvi (macOS “Data Access Blocked”). Ja Chromium tomēr avarē — nākamreiz automātiski esošais pārlūks."
-        ],
-        "en": [
-          "Chromium pārlūks (Mac, izmēģinājums): vairs neavarē, ja aģentūras lapa (piem. Shutterstock) prasa atļauju — atbild “nē”; kļūdas pārlūkā raksta žurnālā, nevis aptur procesu; Chromium neaiztiek sistēmas atslēgu krātuvi (macOS “Data Access Blocked”). Ja Chromium tomēr avarē — nākamreiz automātiski esošais pārlūks."
         ]
       }
     }
