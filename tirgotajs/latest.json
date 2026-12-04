@@ -1,20 +1,40 @@
 {
   "test": {
-    "version": "0.1.0-test50",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/tirgotajs/tirgotajs-0.1.0-test50.zip",
-    "sha256": "7e1e1ab682731b504c71bd3d867e4fcdce6f51f8fccc8a8de306adf35aeeb8ab",
-    "size": 6906149,
-    "date": "2026-12-02",
+    "version": "0.1.0-test51",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/tirgotajs/tirgotajs-0.1.0-test51.zip",
+    "sha256": "91b48dea7c7d127bb84a20964ea73818ecb34adc52bfea9159af9ff4c7169f50",
+    "size": 6907216,
+    "date": "2026-12-04",
     "notes": {
       "lv": [
-        "Komplekta punktiņš: augšupielādētās (jāspiež Submit) rāda pirms \"jau aģentūrā\"."
+        "Jaukts komplekts: FTP nesūta citas kategorijas bildes (RF bildes ED komplektā).",
+        "Ar roku pārvietotai bildei atzīme \"augšupielādēts\" noņemta — sūtīs no jaunā komplekta.",
+        "Rīta atskaite: aģentūra bez sūtāmām bildēm skaitās nokārtota — josla vairs neiestrēgst."
       ],
       "en": [
-        "Komplekta punktiņš: augšupielādētās (jāspiež Submit) rāda pirms \"jau aģentūrā\"."
+        "Jaukts komplekts: FTP nesūta citas kategorijas bildes (RF bildes ED komplektā).",
+        "Ar roku pārvietotai bildei atzīme \"augšupielādēts\" noņemta — sūtīs no jaunā komplekta.",
+        "Rīta atskaite: aģentūra bez sūtāmām bildēm skaitās nokārtota — josla vairs neiestrēgst."
       ]
     }
   },
   "history": [
+    {
+      "version": "0.1.0-test51",
+      "date": "2026-12-04",
+      "notes": {
+        "lv": [
+          "Jaukts komplekts: FTP nesūta citas kategorijas bildes (RF bildes ED komplektā).",
+          "Ar roku pārvietotai bildei atzīme \"augšupielādēts\" noņemta — sūtīs no jaunā komplekta.",
+          "Rīta atskaite: aģentūra bez sūtāmām bildēm skaitās nokārtota — josla vairs neiestrēgst."
+        ],
+        "en": [
+          "Jaukts komplekts: FTP nesūta citas kategorijas bildes (RF bildes ED komplektā).",
+          "Ar roku pārvietotai bildei atzīme \"augšupielādēts\" noņemta — sūtīs no jaunā komplekta.",
+          "Rīta atskaite: aģentūra bez sūtāmām bildēm skaitās nokārtota — josla vairs neiestrēgst."
+        ]
+      }
+    },
     {
       "version": "0.1.0-test50",
       "date": "2026-12-02",
@@ -566,30 +586,6 @@
         "en": [
           "Sērijas bez manifesta sērijas mapē (no Mac caur Synology Drive) — manifests no kopējās mapes \"Manifesti\".",
           "Manifesta mape \"_fotostokeris\" (bez punkta); vecās \".fotostokeris\" joprojām lasa."
-        ]
-      }
-    },
-    {
-      "version": "0.1.0-test11",
-      "date": "2026-11-04",
-      "notes": {
-        "lv": [
-          "Līdzīgās bildes: stingrāka salīdzināšana (sīktēli, nobīde), atliktās redzamas ieteikumā, poga \"Nav līdzīgas\".",
-          "Komplekta nosaukums ar licenci priekšā (RF-/ED-/EDI-).",
-          "Komplektu tabulā krāsaini punkti ar mākonīti un leģenda; pogas zem komplekta.",
-          "Paskaidrojums, kāpēc ne visas bildes tiek sūtītas/atzīmētas.",
-          "Pieslēgumi: \"Saglabāt\" saglabā visu, sftp:// netraucē, pārbaudē iemesls, Adobe ID atgādinājums, \"mape serverī\", kļūdas žurnālā.",
-          "Zoonar un Ingram; Depositphotos/Magnific/Zoonar serveri; Ingram — bez ED/EDI, atstarpes → \"_\".",
-          "Windows: mapes izvēles logs priekšā (core — visiem moduļiem)."
-        ],
-        "en": [
-          "Līdzīgās bildes: stingrāka salīdzināšana (sīktēli, nobīde), atliktās redzamas ieteikumā, poga \"Nav līdzīgas\".",
-          "Komplekta nosaukums ar licenci priekšā (RF-/ED-/EDI-).",
-          "Komplektu tabulā krāsaini punkti ar mākonīti un leģenda; pogas zem komplekta.",
-          "Paskaidrojums, kāpēc ne visas bildes tiek sūtītas/atzīmētas.",
-          "Pieslēgumi: \"Saglabāt\" saglabā visu, sftp:// netraucē, pārbaudē iemesls, Adobe ID atgādinājums, \"mape serverī\", kļūdas žurnālā.",
-          "Zoonar un Ingram; Depositphotos/Magnific/Zoonar serveri; Ingram — bez ED/EDI, atstarpes → \"_\".",
-          "Windows: mapes izvēles logs priekšā (core — visiem moduļiem)."
         ]
       }
     }
