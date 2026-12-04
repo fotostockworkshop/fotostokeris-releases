@@ -1,20 +1,32 @@
 {
   "test": {
-    "version": "0.3.1-test131",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test131.zip",
-    "sha256": "49b28f395c46bd6c8a27b34d85aa5debd7a30bf9a7fc15cf3390f71284ea3718",
-    "size": 11023084,
+    "version": "0.3.1-test132",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test132.zip",
+    "sha256": "3f505e7ad95de6b297f1ca963df831e203a7a3ad2ff723d39b7e6499d7231887",
+    "size": 11023433,
     "date": "2026-12-04",
     "notes": {
       "lv": [
-        "iStock portfelis no DeepMeta: skaits tagad tiek atrasts arī Analītiķa šaurajā logā (tur DeepMeta tabulas virsraksts ir saīsināts “IMG / ILL”). DeepMeta ielogošanās ar saglabāto paroli notiek pati."
+        "Magnific: pēc rēķina apstiprināšanas kolonnā “līdz minimumam” rakstīts “var izmaksāt” (kā citām aģentūrām); “Rēķins apstiprināts … izmaksa līdz 15. datumam” paliek tikai kolonnā “Pēdējā izmaksa”."
       ],
       "en": [
-        "iStock portfelis no DeepMeta: skaits tagad tiek atrasts arī Analītiķa šaurajā logā (tur DeepMeta tabulas virsraksts ir saīsināts “IMG / ILL”). DeepMeta ielogošanās ar saglabāto paroli notiek pati."
+        "Magnific: pēc rēķina apstiprināšanas kolonnā “līdz minimumam” rakstīts “var izmaksāt” (kā citām aģentūrām); “Rēķins apstiprināts … izmaksa līdz 15. datumam” paliek tikai kolonnā “Pēdējā izmaksa”."
       ]
     }
   },
   "history": [
+    {
+      "version": "0.3.1-test132",
+      "date": "2026-12-04",
+      "notes": {
+        "lv": [
+          "Magnific: pēc rēķina apstiprināšanas kolonnā “līdz minimumam” rakstīts “var izmaksāt” (kā citām aģentūrām); “Rēķins apstiprināts … izmaksa līdz 15. datumam” paliek tikai kolonnā “Pēdējā izmaksa”."
+        ],
+        "en": [
+          "Magnific: pēc rēķina apstiprināšanas kolonnā “līdz minimumam” rakstīts “var izmaksāt” (kā citām aģentūrām); “Rēķins apstiprināts … izmaksa līdz 15. datumam” paliek tikai kolonnā “Pēdējā izmaksa”."
+        ]
+      }
+    },
     {
       "version": "0.3.1-test131",
       "date": "2026-12-04",
@@ -502,18 +514,6 @@
         ],
         "en": [
           "Adobe: portfeļa lielums no lauka “contentTotal” (pārbaudīts — sakrīt ar Adobe lapas “All (…)”); test92 meklētu nepareizu skaitli (lejupielāžu kopsummu)."
-        ]
-      }
-    },
-    {
-      "version": "0.3.1-test92",
-      "date": "2026-11-20",
-      "notes": {
-        "lv": [
-          "Adobe (Chromium pārlūks, Mac): portfeļa lielumu nolasa no apstiprināto bilžu saraksta — sākumlapa vairs nav jāatver, tāpēc atjaunošana vairs negaida 90 s."
-        ],
-        "en": [
-          "Adobe (Chromium pārlūks, Mac): portfeļa lielumu nolasa no apstiprināto bilžu saraksta — sākumlapa vairs nav jāatver, tāpēc atjaunošana vairs negaida 90 s."
         ]
       }
     }
