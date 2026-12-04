@@ -1,20 +1,32 @@
 {
   "test": {
-    "version": "0.3.1-test128",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test128.zip",
-    "sha256": "fc6b201e88bf598306df92538a50e7664fc3d010efa8a6b0124fbf3d90ad871b",
-    "size": 11016154,
+    "version": "0.3.1-test129",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test129.zip",
+    "sha256": "db7208eafd0f05e49e1aebecfdbe46df943de615a9178d57fea1a4d9d70cbef7",
+    "size": 11019873,
     "date": "2026-12-04",
     "notes": {
       "lv": [
-        "Magnific: apstiprināts rēķins (lapā statuss “Pending of payment”) vairs netiek rādīts kā “jāapstiprina” — Izmaksās rakstīts “Rēķins apstiprināts: €… — izmaksa līdz 15. datumam”, un Magnific vairs nav sarakstā “Var pieprasīt izmaksu”."
+        "iStock portfeļa lielums tagad tiek ņemts no DeepMeta (Getty to iesaka ESP sadaļā “Other tools”), jo iStock veikals Analītiķa logam rādīja robotu pārbaudi. Iestatījumi → Pieslēgšanās dati aģentūrām → “DeepMeta (iStock portfelim)”: ieraksti DeepMeta e-pastu un paroli, Analītiķis ielogosies pats. Ja DeepMeta neizdodas — iStock veikals kā agrāk; ja tur robotu pārbaude, līdz rītam vairs nemēģina (agrāk ~40 s katrā atjaunošanā)."
       ],
       "en": [
-        "Magnific: apstiprināts rēķins (lapā statuss “Pending of payment”) vairs netiek rādīts kā “jāapstiprina” — Izmaksās rakstīts “Rēķins apstiprināts: €… — izmaksa līdz 15. datumam”, un Magnific vairs nav sarakstā “Var pieprasīt izmaksu”."
+        "iStock portfeļa lielums tagad tiek ņemts no DeepMeta (Getty to iesaka ESP sadaļā “Other tools”), jo iStock veikals Analītiķa logam rādīja robotu pārbaudi. Iestatījumi → Pieslēgšanās dati aģentūrām → “DeepMeta (iStock portfelim)”: ieraksti DeepMeta e-pastu un paroli, Analītiķis ielogosies pats. Ja DeepMeta neizdodas — iStock veikals kā agrāk; ja tur robotu pārbaude, līdz rītam vairs nemēģina (agrāk ~40 s katrā atjaunošanā)."
       ]
     }
   },
   "history": [
+    {
+      "version": "0.3.1-test129",
+      "date": "2026-12-04",
+      "notes": {
+        "lv": [
+          "iStock portfeļa lielums tagad tiek ņemts no DeepMeta (Getty to iesaka ESP sadaļā “Other tools”), jo iStock veikals Analītiķa logam rādīja robotu pārbaudi. Iestatījumi → Pieslēgšanās dati aģentūrām → “DeepMeta (iStock portfelim)”: ieraksti DeepMeta e-pastu un paroli, Analītiķis ielogosies pats. Ja DeepMeta neizdodas — iStock veikals kā agrāk; ja tur robotu pārbaude, līdz rītam vairs nemēģina (agrāk ~40 s katrā atjaunošanā)."
+        ],
+        "en": [
+          "iStock portfeļa lielums tagad tiek ņemts no DeepMeta (Getty to iesaka ESP sadaļā “Other tools”), jo iStock veikals Analītiķa logam rādīja robotu pārbaudi. Iestatījumi → Pieslēgšanās dati aģentūrām → “DeepMeta (iStock portfelim)”: ieraksti DeepMeta e-pastu un paroli, Analītiķis ielogosies pats. Ja DeepMeta neizdodas — iStock veikals kā agrāk; ja tur robotu pārbaude, līdz rītam vairs nemēģina (agrāk ~40 s katrā atjaunošanā)."
+        ]
+      }
+    },
     {
       "version": "0.3.1-test128",
       "date": "2026-12-04",
@@ -508,24 +520,6 @@
           "Statusa rindā redzama jebkura atjaunošana: arī fonā notiekošā un aģentūras, kas gaida rindā otram pārlūkam (piem. “Atjauno: Shutterstock · rindā: Adobe”). Statuss tiek pārbaudīts arī tad, ja atjaunošanu sāka pati programma.",
           "Chromium pārlūks (Mac, izmēģinājums): Adobe vairs neiestrēgst uz 5 min pēc portfeļa lapas atvēršanas — ja 30 s nav ziņu, lasīšanu sāk vēlreiz; ja portfeļa lapa neatbild 90 s, portfeli šoreiz izlaiž un aģentūra beidz bez kļūdas (pārējie dati jau saglabāti).",
           "Cilvēka pārbaude: slēptā reCAPTCHA / hCaptcha ielogošanās lapā (piem. Bigstock) vairs netiek uzskatīta par pārbaudi — logs vairs neparādās velti."
-        ]
-      }
-    },
-    {
-      "version": "0.3.1-test89",
-      "date": "2026-11-20",
-      "notes": {
-        "lv": [
-          "Chromium pārlūks (Mac, izmēģinājums): Shutterstock vienmēr atjauno ar esošo pārlūku (Chromium tas atraida kā robotu) — pēc Chromium aģentūrām, automātiski; pārējās aģentūras — ar Chromium.",
-          "Cilvēka pārbaudes (Cloudflare, DataDome, hCaptcha, reCAPTCHA, “unusual activity”): Analītiķis neko neaizpilda un uzreiz rāda logu tev.",
-          "Manas bildes aģentūrās: bez Bigstock kolonnas (Bigstock jaunas bildes nepieņem).",
-          "Portfeļa lielums: Bigstock vietne slēdzas 8.12.2026 — no 2027. gada Bigstock rindu nerāda (vēsture paliek); paskaidrojumā noņemts teikums par kopsummu, kuras tabulā nav."
-        ],
-        "en": [
-          "Chromium pārlūks (Mac, izmēģinājums): Shutterstock vienmēr atjauno ar esošo pārlūku (Chromium tas atraida kā robotu) — pēc Chromium aģentūrām, automātiski; pārējās aģentūras — ar Chromium.",
-          "Cilvēka pārbaudes (Cloudflare, DataDome, hCaptcha, reCAPTCHA, “unusual activity”): Analītiķis neko neaizpilda un uzreiz rāda logu tev.",
-          "Manas bildes aģentūrās: bez Bigstock kolonnas (Bigstock jaunas bildes nepieņem).",
-          "Portfeļa lielums: Bigstock vietne slēdzas 8.12.2026 — no 2027. gada Bigstock rindu nerāda (vēsture paliek); paskaidrojumā noņemts teikums par kopsummu, kuras tabulā nav."
         ]
       }
     }
