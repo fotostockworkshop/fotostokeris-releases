@@ -1,20 +1,32 @@
 {
   "test": {
-    "version": "0.3.1-test127",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test127.zip",
-    "sha256": "fccba478ac70352a75dcbd437e850a3942b48ec365ddf02787505195559c87b5",
-    "size": 11014689,
+    "version": "0.3.1-test128",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test128.zip",
+    "sha256": "fc6b201e88bf598306df92538a50e7664fc3d010efa8a6b0124fbf3d90ad871b",
+    "size": 11016154,
     "date": "2026-12-04",
     "notes": {
       "lv": [
-        "Magnific: ja gaidošais rēķins ir zem €50 minimuma (piem., €36.33), tas pāriet nākamajā rēķinā — tagad “pieejams” rāda nākamā rēķina summu kopā ar to (piem., ~€60), un tabulā rakstīts “varēs izmaksāt pēc apstiprināšanas”, nevis “var izmaksāt”."
+        "Magnific: apstiprināts rēķins (lapā statuss “Pending of payment”) vairs netiek rādīts kā “jāapstiprina” — Izmaksās rakstīts “Rēķins apstiprināts: €… — izmaksa līdz 15. datumam”, un Magnific vairs nav sarakstā “Var pieprasīt izmaksu”."
       ],
       "en": [
-        "Magnific: ja gaidošais rēķins ir zem €50 minimuma (piem., €36.33), tas pāriet nākamajā rēķinā — tagad “pieejams” rāda nākamā rēķina summu kopā ar to (piem., ~€60), un tabulā rakstīts “varēs izmaksāt pēc apstiprināšanas”, nevis “var izmaksāt”."
+        "Magnific: apstiprināts rēķins (lapā statuss “Pending of payment”) vairs netiek rādīts kā “jāapstiprina” — Izmaksās rakstīts “Rēķins apstiprināts: €… — izmaksa līdz 15. datumam”, un Magnific vairs nav sarakstā “Var pieprasīt izmaksu”."
       ]
     }
   },
   "history": [
+    {
+      "version": "0.3.1-test128",
+      "date": "2026-12-04",
+      "notes": {
+        "lv": [
+          "Magnific: apstiprināts rēķins (lapā statuss “Pending of payment”) vairs netiek rādīts kā “jāapstiprina” — Izmaksās rakstīts “Rēķins apstiprināts: €… — izmaksa līdz 15. datumam”, un Magnific vairs nav sarakstā “Var pieprasīt izmaksu”."
+        ],
+        "en": [
+          "Magnific: apstiprināts rēķins (lapā statuss “Pending of payment”) vairs netiek rādīts kā “jāapstiprina” — Izmaksās rakstīts “Rēķins apstiprināts: €… — izmaksa līdz 15. datumam”, un Magnific vairs nav sarakstā “Var pieprasīt izmaksu”."
+        ]
+      }
+    },
     {
       "version": "0.3.1-test127",
       "date": "2026-12-04",
@@ -514,18 +526,6 @@
           "Cilvēka pārbaudes (Cloudflare, DataDome, hCaptcha, reCAPTCHA, “unusual activity”): Analītiķis neko neaizpilda un uzreiz rāda logu tev.",
           "Manas bildes aģentūrās: bez Bigstock kolonnas (Bigstock jaunas bildes nepieņem).",
           "Portfeļa lielums: Bigstock vietne slēdzas 8.12.2026 — no 2027. gada Bigstock rindu nerāda (vēsture paliek); paskaidrojumā noņemts teikums par kopsummu, kuras tabulā nav."
-        ]
-      }
-    },
-    {
-      "version": "0.3.1-test88",
-      "date": "2026-11-19",
-      "notes": {
-        "lv": [
-          "Chromium pārlūks (Mac, izmēģinājums): piesakās ar savu īsto Chrome versiju (agrāk izdomāta “Chrome 130”, ko Shutterstock un Ingram robotu aizsardzība uzskatīja par aizdomīgu)."
-        ],
-        "en": [
-          "Chromium pārlūks (Mac, izmēģinājums): piesakās ar savu īsto Chrome versiju (agrāk izdomāta “Chrome 130”, ko Shutterstock un Ingram robotu aizsardzība uzskatīja par aizdomīgu)."
         ]
       }
     }
