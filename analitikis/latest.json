@@ -1,20 +1,32 @@
 {
   "test": {
-    "version": "0.3.1-test130",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test130.zip",
-    "sha256": "b8ffca9e84577baab9cf07f7f99ac23aa06bdd5c7e601b6d75ddb3ed1a7c00b1",
-    "size": 11022375,
+    "version": "0.3.1-test131",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test131.zip",
+    "sha256": "49b28f395c46bd6c8a27b34d85aa5debd7a30bf9a7fc15cf3390f71284ea3718",
+    "size": 11023084,
     "date": "2026-12-04",
     "notes": {
       "lv": [
-        "Datu vākšana (Mac, Chromium): ja aģentūras lapa parāda paziņojuma logu (piem., “Vai pamest lapu?”), tas slēptā logā vairs neiesaldē atjaunošanu — programma to apstiprina pati. Ja lapa neatbild 10 s, žurnālā rakstīts “lapa neatbild uz JS” un adrese; žurnālā redzama arī pāreja uz citu vietni (piem., iStock → DeepMeta)."
+        "iStock portfelis no DeepMeta: skaits tagad tiek atrasts arī Analītiķa šaurajā logā (tur DeepMeta tabulas virsraksts ir saīsināts “IMG / ILL”). DeepMeta ielogošanās ar saglabāto paroli notiek pati."
       ],
       "en": [
-        "Datu vākšana (Mac, Chromium): ja aģentūras lapa parāda paziņojuma logu (piem., “Vai pamest lapu?”), tas slēptā logā vairs neiesaldē atjaunošanu — programma to apstiprina pati. Ja lapa neatbild 10 s, žurnālā rakstīts “lapa neatbild uz JS” un adrese; žurnālā redzama arī pāreja uz citu vietni (piem., iStock → DeepMeta)."
+        "iStock portfelis no DeepMeta: skaits tagad tiek atrasts arī Analītiķa šaurajā logā (tur DeepMeta tabulas virsraksts ir saīsināts “IMG / ILL”). DeepMeta ielogošanās ar saglabāto paroli notiek pati."
       ]
     }
   },
   "history": [
+    {
+      "version": "0.3.1-test131",
+      "date": "2026-12-04",
+      "notes": {
+        "lv": [
+          "iStock portfelis no DeepMeta: skaits tagad tiek atrasts arī Analītiķa šaurajā logā (tur DeepMeta tabulas virsraksts ir saīsināts “IMG / ILL”). DeepMeta ielogošanās ar saglabāto paroli notiek pati."
+        ],
+        "en": [
+          "iStock portfelis no DeepMeta: skaits tagad tiek atrasts arī Analītiķa šaurajā logā (tur DeepMeta tabulas virsraksts ir saīsināts “IMG / ILL”). DeepMeta ielogošanās ar saglabāto paroli notiek pati."
+        ]
+      }
+    },
     {
       "version": "0.3.1-test130",
       "date": "2026-12-04",
@@ -502,20 +514,6 @@
         ],
         "en": [
           "Adobe (Chromium pārlūks, Mac): portfeļa lielumu nolasa no apstiprināto bilžu saraksta — sākumlapa vairs nav jāatver, tāpēc atjaunošana vairs negaida 90 s."
-        ]
-      }
-    },
-    {
-      "version": "0.3.1-test91",
-      "date": "2026-11-20",
-      "notes": {
-        "lv": [
-          "Chromium pārlūks (Mac, izmēģinājums): Adobe vairs neiestrēgst pie 97 % — ja portfeļa lapa 90 s neatbild, portfeli šodien izlaiž un Adobe beidz bez kļūdas (pārdošanas un statusi jau saglabāti); tajā dienā portfeli vairs nemēģina.",
-          "Manas bildes aģentūrās: komplektu sīktēli vairs nemirgo atjaunošanas laikā — tabulu pārzīmē tikai, ja kaut kas mainījies, un manifestus nelasa vairākas reizes pēc kārtas."
-        ],
-        "en": [
-          "Chromium pārlūks (Mac, izmēģinājums): Adobe vairs neiestrēgst pie 97 % — ja portfeļa lapa 90 s neatbild, portfeli šodien izlaiž un Adobe beidz bez kļūdas (pārdošanas un statusi jau saglabāti); tajā dienā portfeli vairs nemēģina.",
-          "Manas bildes aģentūrās: komplektu sīktēli vairs nemirgo atjaunošanas laikā — tabulu pārzīmē tikai, ja kaut kas mainījies, un manifestus nelasa vairākas reizes pēc kārtas."
         ]
       }
     }
