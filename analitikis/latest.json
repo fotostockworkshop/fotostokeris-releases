@@ -1,24 +1,40 @@
 {
   "test": {
-    "version": "0.3.1-test134",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test134.zip",
-    "sha256": "3b3e0da7acdea831799d695a710ffc023fc9692d25c2c3eb1c1ee16389a88883",
-    "size": 11042684,
+    "version": "0.3.1-test135",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test135.zip",
+    "sha256": "9a228dabaead8b64a897e19d2f3511d7309aa0eb71bf6c441750c9812ac726c0",
+    "size": 11046775,
     "date": "2026-12-08",
     "notes": {
       "lv": [
-        "Bigstock (un jebkura cita aģentūra) cilvēka pārbaude vairs neiesaldē visu atjaunošanu: kamēr lapā ir pārbaude, programma neaizpilda ielogošanās laukus (ielogojies logā pats), un, ja aģentūras lapa 15 s neatbild, programma to pamet un turpina ar pārējām.",
-        "Jauns: aģentūras stāvoklis. Iestatījumi → “Cik bieži atjaunot” → kolonna “Stāvoklis”: Darbojas / Pārdošana slēgta (portfeli un statusus vairs nelasa, ienākumus un izmaksas pārbauda reizi nedēļā) / Aģentūra slēgta (vairs neko nepārbauda) + datums. Vēsture vienmēr paliek; portfeļa tabulā aģentūras rinda no nākamā gada vairs nav. Kartītē augšējā labajā stūrī — svece lauru vainagā un “… slēgta · datums”; pārdošanai slēgtai — poga “Pārbaudīt izmaksas”.",
-        "Bigstock pēc noklusējuma: “Pārdošana slēgta · 08.12.2026” (Bigstock beidza pārdošanu; ienākumi no Shutterstock datu licencēšanas un izmaksas paliek pieejami autoru portālā)."
+        "Shutterstock izmaksas lapu programma tagad pārbauda katru dienu no mēneša 1. datuma, kamēr šī mēneša izmaksa nav redzēta (decembra izmaksa agrāk nenolasījās līdz nedēļas pārbaudei).",
+        "Shutterstock prognoze: summa no visiem mēneša ienākumiem (arī “Other” — datu licencēšana), ieskaitot iepriekšējos mēnešus, kas bija zem minimuma, mīnus ASV nodoklis pēc pēdējo izmaksu vidējās attiecības (novembrim ~$167 agrākā $153 vietā; īstā izmaksa $164.90).",
+        "Slēgtas aģentūras kartītē ir poga “Atvienot”; atvienotai “Pārdošana slēgta” aģentūrai — “Pieslēgt”."
       ],
       "en": [
-        "Bigstock (un jebkura cita aģentūra) cilvēka pārbaude vairs neiesaldē visu atjaunošanu: kamēr lapā ir pārbaude, programma neaizpilda ielogošanās laukus (ielogojies logā pats), un, ja aģentūras lapa 15 s neatbild, programma to pamet un turpina ar pārējām.",
-        "Jauns: aģentūras stāvoklis. Iestatījumi → “Cik bieži atjaunot” → kolonna “Stāvoklis”: Darbojas / Pārdošana slēgta (portfeli un statusus vairs nelasa, ienākumus un izmaksas pārbauda reizi nedēļā) / Aģentūra slēgta (vairs neko nepārbauda) + datums. Vēsture vienmēr paliek; portfeļa tabulā aģentūras rinda no nākamā gada vairs nav. Kartītē augšējā labajā stūrī — svece lauru vainagā un “… slēgta · datums”; pārdošanai slēgtai — poga “Pārbaudīt izmaksas”.",
-        "Bigstock pēc noklusējuma: “Pārdošana slēgta · 08.12.2026” (Bigstock beidza pārdošanu; ienākumi no Shutterstock datu licencēšanas un izmaksas paliek pieejami autoru portālā)."
+        "Shutterstock izmaksas lapu programma tagad pārbauda katru dienu no mēneša 1. datuma, kamēr šī mēneša izmaksa nav redzēta (decembra izmaksa agrāk nenolasījās līdz nedēļas pārbaudei).",
+        "Shutterstock prognoze: summa no visiem mēneša ienākumiem (arī “Other” — datu licencēšana), ieskaitot iepriekšējos mēnešus, kas bija zem minimuma, mīnus ASV nodoklis pēc pēdējo izmaksu vidējās attiecības (novembrim ~$167 agrākā $153 vietā; īstā izmaksa $164.90).",
+        "Slēgtas aģentūras kartītē ir poga “Atvienot”; atvienotai “Pārdošana slēgta” aģentūrai — “Pieslēgt”."
       ]
     }
   },
   "history": [
+    {
+      "version": "0.3.1-test135",
+      "date": "2026-12-08",
+      "notes": {
+        "lv": [
+          "Shutterstock izmaksas lapu programma tagad pārbauda katru dienu no mēneša 1. datuma, kamēr šī mēneša izmaksa nav redzēta (decembra izmaksa agrāk nenolasījās līdz nedēļas pārbaudei).",
+          "Shutterstock prognoze: summa no visiem mēneša ienākumiem (arī “Other” — datu licencēšana), ieskaitot iepriekšējos mēnešus, kas bija zem minimuma, mīnus ASV nodoklis pēc pēdējo izmaksu vidējās attiecības (novembrim ~$167 agrākā $153 vietā; īstā izmaksa $164.90).",
+          "Slēgtas aģentūras kartītē ir poga “Atvienot”; atvienotai “Pārdošana slēgta” aģentūrai — “Pieslēgt”."
+        ],
+        "en": [
+          "Shutterstock izmaksas lapu programma tagad pārbauda katru dienu no mēneša 1. datuma, kamēr šī mēneša izmaksa nav redzēta (decembra izmaksa agrāk nenolasījās līdz nedēļas pārbaudei).",
+          "Shutterstock prognoze: summa no visiem mēneša ienākumiem (arī “Other” — datu licencēšana), ieskaitot iepriekšējos mēnešus, kas bija zem minimuma, mīnus ASV nodoklis pēc pēdējo izmaksu vidējās attiecības (novembrim ~$167 agrākā $153 vietā; īstā izmaksa $164.90).",
+          "Slēgtas aģentūras kartītē ir poga “Atvienot”; atvienotai “Pārdošana slēgta” aģentūrai — “Pieslēgt”."
+        ]
+      }
+    },
     {
       "version": "0.3.1-test134",
       "date": "2026-12-08",
@@ -506,18 +522,6 @@
         "en": [
           "Izmaksas: nauda vairs nepazūd — izmaksa ceļā (aģentūra jau izmaksājusi, bet saņemšanas datums vēl priekšā) paliek gan neizmaksātajā, gan pieejamajā, līdz saņemta (piem. iStock $106.34 līdz ~23.11.). Attiecas uz visām aģentūrām (Envato un Magnific — savs aprēķins).",
           "Automātiskām izmaksām (iStock u.c.) ⓘ tagad rāda “izmaksa 25.11. · PayPal ~23.11.”, nevis “pieprasīts”."
-        ]
-      }
-    },
-    {
-      "version": "0.3.1-test95",
-      "date": "2026-11-20",
-      "notes": {
-        "lv": [
-          "iStock / Getty: izmaksu izrakstu no katra mēneša 20. datuma pārbauda katru dienu, līdz šī mēneša izmaksa nolasīta (agrāk — reizi nedēļā, tāpēc jaunā izmaksa parādījās ar nokavēšanos)."
-        ],
-        "en": [
-          "iStock / Getty: izmaksu izrakstu no katra mēneša 20. datuma pārbauda katru dienu, līdz šī mēneša izmaksa nolasīta (agrāk — reizi nedēļā, tāpēc jaunā izmaksa parādījās ar nokavēšanos)."
         ]
       }
     }
