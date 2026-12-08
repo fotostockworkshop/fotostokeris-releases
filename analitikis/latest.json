@@ -1,20 +1,40 @@
 {
   "test": {
-    "version": "0.3.1-test133",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test133.zip",
-    "sha256": "475f981ace7931b87f274c53b47a79e97a685554610c191efc9cea00e16e3d82",
-    "size": 11013808,
+    "version": "0.3.1-test134",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test134.zip",
+    "sha256": "3b3e0da7acdea831799d695a710ffc023fc9692d25c2c3eb1c1ee16389a88883",
+    "size": 11042684,
     "date": "2026-12-08",
     "notes": {
       "lv": [
-        "Atjaunošana ātrāka: Dreamstime iesniegumu statusus programma vairs nelasa katrā atjaunošanā, bet ne biežāk kā 2 reizes dienā (agrāk ~1,5 min katru reizi). Adobe citus maksājumus un bonusu grafiku (visa vēsture) lasa tikai pirmajā atjaunošanā dienā; Adobe portfeļa lielumu — uzreiz no ātrā avota (agrāk ~25 s gaidīšana)."
+        "Bigstock (un jebkura cita aģentūra) cilvēka pārbaude vairs neiesaldē visu atjaunošanu: kamēr lapā ir pārbaude, programma neaizpilda ielogošanās laukus (ielogojies logā pats), un, ja aģentūras lapa 15 s neatbild, programma to pamet un turpina ar pārējām.",
+        "Jauns: aģentūras stāvoklis. Iestatījumi → “Cik bieži atjaunot” → kolonna “Stāvoklis”: Darbojas / Pārdošana slēgta (portfeli un statusus vairs nelasa, ienākumus un izmaksas pārbauda reizi nedēļā) / Aģentūra slēgta (vairs neko nepārbauda) + datums. Vēsture vienmēr paliek; portfeļa tabulā aģentūras rinda no nākamā gada vairs nav. Kartītē augšējā labajā stūrī — svece lauru vainagā un “… slēgta · datums”; pārdošanai slēgtai — poga “Pārbaudīt izmaksas”.",
+        "Bigstock pēc noklusējuma: “Pārdošana slēgta · 08.12.2026” (Bigstock beidza pārdošanu; ienākumi no Shutterstock datu licencēšanas un izmaksas paliek pieejami autoru portālā)."
       ],
       "en": [
-        "Atjaunošana ātrāka: Dreamstime iesniegumu statusus programma vairs nelasa katrā atjaunošanā, bet ne biežāk kā 2 reizes dienā (agrāk ~1,5 min katru reizi). Adobe citus maksājumus un bonusu grafiku (visa vēsture) lasa tikai pirmajā atjaunošanā dienā; Adobe portfeļa lielumu — uzreiz no ātrā avota (agrāk ~25 s gaidīšana)."
+        "Bigstock (un jebkura cita aģentūra) cilvēka pārbaude vairs neiesaldē visu atjaunošanu: kamēr lapā ir pārbaude, programma neaizpilda ielogošanās laukus (ielogojies logā pats), un, ja aģentūras lapa 15 s neatbild, programma to pamet un turpina ar pārējām.",
+        "Jauns: aģentūras stāvoklis. Iestatījumi → “Cik bieži atjaunot” → kolonna “Stāvoklis”: Darbojas / Pārdošana slēgta (portfeli un statusus vairs nelasa, ienākumus un izmaksas pārbauda reizi nedēļā) / Aģentūra slēgta (vairs neko nepārbauda) + datums. Vēsture vienmēr paliek; portfeļa tabulā aģentūras rinda no nākamā gada vairs nav. Kartītē augšējā labajā stūrī — svece lauru vainagā un “… slēgta · datums”; pārdošanai slēgtai — poga “Pārbaudīt izmaksas”.",
+        "Bigstock pēc noklusējuma: “Pārdošana slēgta · 08.12.2026” (Bigstock beidza pārdošanu; ienākumi no Shutterstock datu licencēšanas un izmaksas paliek pieejami autoru portālā)."
       ]
     }
   },
   "history": [
+    {
+      "version": "0.3.1-test134",
+      "date": "2026-12-08",
+      "notes": {
+        "lv": [
+          "Bigstock (un jebkura cita aģentūra) cilvēka pārbaude vairs neiesaldē visu atjaunošanu: kamēr lapā ir pārbaude, programma neaizpilda ielogošanās laukus (ielogojies logā pats), un, ja aģentūras lapa 15 s neatbild, programma to pamet un turpina ar pārējām.",
+          "Jauns: aģentūras stāvoklis. Iestatījumi → “Cik bieži atjaunot” → kolonna “Stāvoklis”: Darbojas / Pārdošana slēgta (portfeli un statusus vairs nelasa, ienākumus un izmaksas pārbauda reizi nedēļā) / Aģentūra slēgta (vairs neko nepārbauda) + datums. Vēsture vienmēr paliek; portfeļa tabulā aģentūras rinda no nākamā gada vairs nav. Kartītē augšējā labajā stūrī — svece lauru vainagā un “… slēgta · datums”; pārdošanai slēgtai — poga “Pārbaudīt izmaksas”.",
+          "Bigstock pēc noklusējuma: “Pārdošana slēgta · 08.12.2026” (Bigstock beidza pārdošanu; ienākumi no Shutterstock datu licencēšanas un izmaksas paliek pieejami autoru portālā)."
+        ],
+        "en": [
+          "Bigstock (un jebkura cita aģentūra) cilvēka pārbaude vairs neiesaldē visu atjaunošanu: kamēr lapā ir pārbaude, programma neaizpilda ielogošanās laukus (ielogojies logā pats), un, ja aģentūras lapa 15 s neatbild, programma to pamet un turpina ar pārējām.",
+          "Jauns: aģentūras stāvoklis. Iestatījumi → “Cik bieži atjaunot” → kolonna “Stāvoklis”: Darbojas / Pārdošana slēgta (portfeli un statusus vairs nelasa, ienākumus un izmaksas pārbauda reizi nedēļā) / Aģentūra slēgta (vairs neko nepārbauda) + datums. Vēsture vienmēr paliek; portfeļa tabulā aģentūras rinda no nākamā gada vairs nav. Kartītē augšējā labajā stūrī — svece lauru vainagā un “… slēgta · datums”; pārdošanai slēgtai — poga “Pārbaudīt izmaksas”.",
+          "Bigstock pēc noklusējuma: “Pārdošana slēgta · 08.12.2026” (Bigstock beidza pārdošanu; ienākumi no Shutterstock datu licencēšanas un izmaksas paliek pieejami autoru portālā)."
+        ]
+      }
+    },
     {
       "version": "0.3.1-test133",
       "date": "2026-12-08",
@@ -498,22 +518,6 @@
         ],
         "en": [
           "iStock / Getty: izmaksu izrakstu no katra mēneša 20. datuma pārbauda katru dienu, līdz šī mēneša izmaksa nolasīta (agrāk — reizi nedēļā, tāpēc jaunā izmaksa parādījās ar nokavēšanos)."
-        ]
-      }
-    },
-    {
-      "version": "0.3.1-test94",
-      "date": "2026-11-20",
-      "notes": {
-        "lv": [
-          "Atjaunošanas beigu paziņojums “Dati atjaunoti…” vairs neatkārtojas desmitiem reižu, un “Manas bildes aģentūrās” sīktēli vairs nemirgo — test90 kļūda: atjaunošanas laikā programma ik pārbaudi uzskatīja, ka atjaunošana beigusies, un pārlādēja lapu.",
-          "Atjaunošanas statuss vairs netiek sabojāts, ja vairākas aģentūras beidz vienlaikus (piem. 3 vienlaikus).",
-          "Chromium (Mac): savācēju vēlreiz palaiž tikai, ja tas pārgāja uz citu lapu un pazuda (Adobe), nevis garās lasīšanās (Dreamstime)."
-        ],
-        "en": [
-          "Atjaunošanas beigu paziņojums “Dati atjaunoti…” vairs neatkārtojas desmitiem reižu, un “Manas bildes aģentūrās” sīktēli vairs nemirgo — test90 kļūda: atjaunošanas laikā programma ik pārbaudi uzskatīja, ka atjaunošana beigusies, un pārlādēja lapu.",
-          "Atjaunošanas statuss vairs netiek sabojāts, ja vairākas aģentūras beidz vienlaikus (piem. 3 vienlaikus).",
-          "Chromium (Mac): savācēju vēlreiz palaiž tikai, ja tas pārgāja uz citu lapu un pazuda (Adobe), nevis garās lasīšanās (Dreamstime)."
         ]
       }
     }
