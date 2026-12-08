@@ -1,24 +1,40 @@
 {
   "test": {
-    "version": "0.3.1-test135",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test135.zip",
-    "sha256": "9a228dabaead8b64a897e19d2f3511d7309aa0eb71bf6c441750c9812ac726c0",
-    "size": 11046775,
+    "version": "0.3.1-test136",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test136.zip",
+    "sha256": "929e685da2fb6b12f757a160ac299a002e68b3fb0161eed2b819088b9074ba30",
+    "size": 11050623,
     "date": "2026-12-08",
     "notes": {
       "lv": [
-        "Shutterstock izmaksas lapu programma tagad pārbauda katru dienu no mēneša 1. datuma, kamēr šī mēneša izmaksa nav redzēta (decembra izmaksa agrāk nenolasījās līdz nedēļas pārbaudei).",
-        "Shutterstock prognoze: summa no visiem mēneša ienākumiem (arī “Other” — datu licencēšana), ieskaitot iepriekšējos mēnešus, kas bija zem minimuma, mīnus ASV nodoklis pēc pēdējo izmaksu vidējās attiecības (novembrim ~$167 agrākā $153 vietā; īstā izmaksa $164.90).",
-        "Slēgtas aģentūras kartītē ir poga “Atvienot”; atvienotai “Pārdošana slēgta” aģentūrai — “Pieslēgt”."
+        "Shutterstock izmaksām programma tagad nolasa summu pirms nodokļa un ieturēto ASV nodokli (no tiem pašiem Shutterstock datiem); izmaksas ⓘ: “aģentūrā $172.24 pirms nodokļa, ieturēts ASV nodoklis $7.34”.",
+        "Shutterstock prognoze nodokli rēķina pēc Shutterstock datiem: 10% no ASV pircēju daļas (vidējā no pēdējām izmaksām).",
+        "Izlabota test135 kļūda: Shutterstock prognoze varēja saskaitīt visus mēnešus kopš sākuma, nevis tikai vēl neizmaksātos."
       ],
       "en": [
-        "Shutterstock izmaksas lapu programma tagad pārbauda katru dienu no mēneša 1. datuma, kamēr šī mēneša izmaksa nav redzēta (decembra izmaksa agrāk nenolasījās līdz nedēļas pārbaudei).",
-        "Shutterstock prognoze: summa no visiem mēneša ienākumiem (arī “Other” — datu licencēšana), ieskaitot iepriekšējos mēnešus, kas bija zem minimuma, mīnus ASV nodoklis pēc pēdējo izmaksu vidējās attiecības (novembrim ~$167 agrākā $153 vietā; īstā izmaksa $164.90).",
-        "Slēgtas aģentūras kartītē ir poga “Atvienot”; atvienotai “Pārdošana slēgta” aģentūrai — “Pieslēgt”."
+        "Shutterstock izmaksām programma tagad nolasa summu pirms nodokļa un ieturēto ASV nodokli (no tiem pašiem Shutterstock datiem); izmaksas ⓘ: “aģentūrā $172.24 pirms nodokļa, ieturēts ASV nodoklis $7.34”.",
+        "Shutterstock prognoze nodokli rēķina pēc Shutterstock datiem: 10% no ASV pircēju daļas (vidējā no pēdējām izmaksām).",
+        "Izlabota test135 kļūda: Shutterstock prognoze varēja saskaitīt visus mēnešus kopš sākuma, nevis tikai vēl neizmaksātos."
       ]
     }
   },
   "history": [
+    {
+      "version": "0.3.1-test136",
+      "date": "2026-12-08",
+      "notes": {
+        "lv": [
+          "Shutterstock izmaksām programma tagad nolasa summu pirms nodokļa un ieturēto ASV nodokli (no tiem pašiem Shutterstock datiem); izmaksas ⓘ: “aģentūrā $172.24 pirms nodokļa, ieturēts ASV nodoklis $7.34”.",
+          "Shutterstock prognoze nodokli rēķina pēc Shutterstock datiem: 10% no ASV pircēju daļas (vidējā no pēdējām izmaksām).",
+          "Izlabota test135 kļūda: Shutterstock prognoze varēja saskaitīt visus mēnešus kopš sākuma, nevis tikai vēl neizmaksātos."
+        ],
+        "en": [
+          "Shutterstock izmaksām programma tagad nolasa summu pirms nodokļa un ieturēto ASV nodokli (no tiem pašiem Shutterstock datiem); izmaksas ⓘ: “aģentūrā $172.24 pirms nodokļa, ieturēts ASV nodoklis $7.34”.",
+          "Shutterstock prognoze nodokli rēķina pēc Shutterstock datiem: 10% no ASV pircēju daļas (vidējā no pēdējām izmaksām).",
+          "Izlabota test135 kļūda: Shutterstock prognoze varēja saskaitīt visus mēnešus kopš sākuma, nevis tikai vēl neizmaksātos."
+        ]
+      }
+    },
     {
       "version": "0.3.1-test135",
       "date": "2026-12-08",
@@ -508,20 +524,6 @@
         "en": [
           "Chromium pārlūks (Mac): slēptie aģentūru logi vairs netiek palēnināti — Depositphotos statusu lasīšana vairs nedrīkstētu iestrēgt (“stalled”); žurnālā redzams, kurā solī Depositphotos atrodas.",
           "Envato: pēc veiksmīgas portfeļa nolasīšanas programma vairs nepārtrauc darbu pēc 90 s — izmaksu saraksts tiek nolasīts līdz galam."
-        ]
-      }
-    },
-    {
-      "version": "0.3.1-test96",
-      "date": "2026-11-20",
-      "notes": {
-        "lv": [
-          "Izmaksas: nauda vairs nepazūd — izmaksa ceļā (aģentūra jau izmaksājusi, bet saņemšanas datums vēl priekšā) paliek gan neizmaksātajā, gan pieejamajā, līdz saņemta (piem. iStock $106.34 līdz ~23.11.). Attiecas uz visām aģentūrām (Envato un Magnific — savs aprēķins).",
-          "Automātiskām izmaksām (iStock u.c.) ⓘ tagad rāda “izmaksa 25.11. · PayPal ~23.11.”, nevis “pieprasīts”."
-        ],
-        "en": [
-          "Izmaksas: nauda vairs nepazūd — izmaksa ceļā (aģentūra jau izmaksājusi, bet saņemšanas datums vēl priekšā) paliek gan neizmaksātajā, gan pieejamajā, līdz saņemta (piem. iStock $106.34 līdz ~23.11.). Attiecas uz visām aģentūrām (Envato un Magnific — savs aprēķins).",
-          "Automātiskām izmaksām (iStock u.c.) ⓘ tagad rāda “izmaksa 25.11. · PayPal ~23.11.”, nevis “pieprasīts”."
         ]
       }
     }
