@@ -1,20 +1,32 @@
 {
   "test": {
-    "version": "0.3.1-test137",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test137.zip",
-    "sha256": "f70ffd8fe41c858ef08f7479622f3af077c33bbc7244c5df37973ab2dc6b5c04",
-    "size": 11051661,
+    "version": "0.3.1-test138",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test138.zip",
+    "sha256": "2a58bce012954e6eb0b928df186e52356b46403b73e44232b53d6ee7c94656aa",
+    "size": 11052745,
     "date": "2026-12-09",
     "notes": {
       "lv": [
-        "Ja aģentūru atjaunošana uz Windows pilnībā sastingst (9.12. pēc Pixta ielogošanās, 8.12. Bigstock), programma to pamana un nepabeigtās aģentūras sāk no jauna pēc ~1,5 minūtes, nevis pēc ~3,5 minūtēm."
+        "Pēc izietas cilvēka pārbaudes (piem. Ingram) programma atkal pati ielogojas — test134–137 tā palika gaidīt, un ielogošanās neizdevās."
       ],
       "en": [
-        "Ja aģentūru atjaunošana uz Windows pilnībā sastingst (9.12. pēc Pixta ielogošanās, 8.12. Bigstock), programma to pamana un nepabeigtās aģentūras sāk no jauna pēc ~1,5 minūtes, nevis pēc ~3,5 minūtēm."
+        "Pēc izietas cilvēka pārbaudes (piem. Ingram) programma atkal pati ielogojas — test134–137 tā palika gaidīt, un ielogošanās neizdevās."
       ]
     }
   },
   "history": [
+    {
+      "version": "0.3.1-test138",
+      "date": "2026-12-09",
+      "notes": {
+        "lv": [
+          "Pēc izietas cilvēka pārbaudes (piem. Ingram) programma atkal pati ielogojas — test134–137 tā palika gaidīt, un ielogošanās neizdevās."
+        ],
+        "en": [
+          "Pēc izietas cilvēka pārbaudes (piem. Ingram) programma atkal pati ielogojas — test134–137 tā palika gaidīt, un ielogošanās neizdevās."
+        ]
+      }
+    },
     {
       "version": "0.3.1-test137",
       "date": "2026-12-09",
@@ -506,18 +518,6 @@
         ],
         "en": [
           "Zaļā josla “Jaunas kopš iepriekšējās atjaunošanas” tagad rāda visu aģentūru jaunās pārdošanas — agrāk Shutterstock atjaunošana (tā notiek pēc Chromium aģentūrām) nodzēsa Adobe, Dreamstime u.c. jaunās pārdošanas, un joslā palika tikai Shutterstock."
-        ]
-      }
-    },
-    {
-      "version": "0.3.1-test98",
-      "date": "2026-11-20",
-      "notes": {
-        "lv": [
-          "Depositphotos: iesniegto bilžu statusi daudz ātrāk — dati (faila nosaukums, apraksts, sīktēls) no tās pašas mazās datu paketes, ko ielādē poga “Edit”, 6 bildes vienlaikus (agrāk katrai bildei visa lapa, ~110 s). Publicētajām bildēm tagad arī faila nosaukums — precīzāka sasaiste “Manas bildes aģentūrās”."
-        ],
-        "en": [
-          "Depositphotos: iesniegto bilžu statusi daudz ātrāk — dati (faila nosaukums, apraksts, sīktēls) no tās pašas mazās datu paketes, ko ielādē poga “Edit”, 6 bildes vienlaikus (agrāk katrai bildei visa lapa, ~110 s). Publicētajām bildēm tagad arī faila nosaukums — precīzāka sasaiste “Manas bildes aģentūrās”."
         ]
       }
     }
