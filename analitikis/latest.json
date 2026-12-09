@@ -1,24 +1,32 @@
 {
   "test": {
-    "version": "0.3.1-test136",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test136.zip",
-    "sha256": "929e685da2fb6b12f757a160ac299a002e68b3fb0161eed2b819088b9074ba30",
-    "size": 11050623,
-    "date": "2026-12-08",
+    "version": "0.3.1-test137",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test137.zip",
+    "sha256": "f70ffd8fe41c858ef08f7479622f3af077c33bbc7244c5df37973ab2dc6b5c04",
+    "size": 11051661,
+    "date": "2026-12-09",
     "notes": {
       "lv": [
-        "Shutterstock izmaksām programma tagad nolasa summu pirms nodokļa un ieturēto ASV nodokli (no tiem pašiem Shutterstock datiem); izmaksas ⓘ: “aģentūrā $172.24 pirms nodokļa, ieturēts ASV nodoklis $7.34”.",
-        "Shutterstock prognoze nodokli rēķina pēc Shutterstock datiem: 10% no ASV pircēju daļas (vidējā no pēdējām izmaksām).",
-        "Izlabota test135 kļūda: Shutterstock prognoze varēja saskaitīt visus mēnešus kopš sākuma, nevis tikai vēl neizmaksātos."
+        "Ja aģentūru atjaunošana uz Windows pilnībā sastingst (9.12. pēc Pixta ielogošanās, 8.12. Bigstock), programma to pamana un nepabeigtās aģentūras sāk no jauna pēc ~1,5 minūtes, nevis pēc ~3,5 minūtēm."
       ],
       "en": [
-        "Shutterstock izmaksām programma tagad nolasa summu pirms nodokļa un ieturēto ASV nodokli (no tiem pašiem Shutterstock datiem); izmaksas ⓘ: “aģentūrā $172.24 pirms nodokļa, ieturēts ASV nodoklis $7.34”.",
-        "Shutterstock prognoze nodokli rēķina pēc Shutterstock datiem: 10% no ASV pircēju daļas (vidējā no pēdējām izmaksām).",
-        "Izlabota test135 kļūda: Shutterstock prognoze varēja saskaitīt visus mēnešus kopš sākuma, nevis tikai vēl neizmaksātos."
+        "Ja aģentūru atjaunošana uz Windows pilnībā sastingst (9.12. pēc Pixta ielogošanās, 8.12. Bigstock), programma to pamana un nepabeigtās aģentūras sāk no jauna pēc ~1,5 minūtes, nevis pēc ~3,5 minūtēm."
       ]
     }
   },
   "history": [
+    {
+      "version": "0.3.1-test137",
+      "date": "2026-12-09",
+      "notes": {
+        "lv": [
+          "Ja aģentūru atjaunošana uz Windows pilnībā sastingst (9.12. pēc Pixta ielogošanās, 8.12. Bigstock), programma to pamana un nepabeigtās aģentūras sāk no jauna pēc ~1,5 minūtes, nevis pēc ~3,5 minūtēm."
+        ],
+        "en": [
+          "Ja aģentūru atjaunošana uz Windows pilnībā sastingst (9.12. pēc Pixta ielogošanās, 8.12. Bigstock), programma to pamana un nepabeigtās aģentūras sāk no jauna pēc ~1,5 minūtes, nevis pēc ~3,5 minūtēm."
+        ]
+      }
+    },
     {
       "version": "0.3.1-test136",
       "date": "2026-12-08",
@@ -510,20 +518,6 @@
         ],
         "en": [
           "Depositphotos: iesniegto bilžu statusi daudz ātrāk — dati (faila nosaukums, apraksts, sīktēls) no tās pašas mazās datu paketes, ko ielādē poga “Edit”, 6 bildes vienlaikus (agrāk katrai bildei visa lapa, ~110 s). Publicētajām bildēm tagad arī faila nosaukums — precīzāka sasaiste “Manas bildes aģentūrās”."
-        ]
-      }
-    },
-    {
-      "version": "0.3.1-test97",
-      "date": "2026-11-20",
-      "notes": {
-        "lv": [
-          "Chromium pārlūks (Mac): slēptie aģentūru logi vairs netiek palēnināti — Depositphotos statusu lasīšana vairs nedrīkstētu iestrēgt (“stalled”); žurnālā redzams, kurā solī Depositphotos atrodas.",
-          "Envato: pēc veiksmīgas portfeļa nolasīšanas programma vairs nepārtrauc darbu pēc 90 s — izmaksu saraksts tiek nolasīts līdz galam."
-        ],
-        "en": [
-          "Chromium pārlūks (Mac): slēptie aģentūru logi vairs netiek palēnināti — Depositphotos statusu lasīšana vairs nedrīkstētu iestrēgt (“stalled”); žurnālā redzams, kurā solī Depositphotos atrodas.",
-          "Envato: pēc veiksmīgas portfeļa nolasīšanas programma vairs nepārtrauc darbu pēc 90 s — izmaksu saraksts tiek nolasīts līdz galam."
         ]
       }
     }
