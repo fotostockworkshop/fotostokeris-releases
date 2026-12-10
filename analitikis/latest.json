@@ -1,20 +1,32 @@
 {
   "test": {
-    "version": "0.3.1-test139",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test139.zip",
-    "sha256": "8c03da398e451db324359fdf32a8f9088e2b25e160b6be297a3d3330770021cf",
-    "size": 11054345,
+    "version": "0.3.1-test140",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test140.zip",
+    "sha256": "aad5786871656284dbd803b3174a7ccf267ea5312498e74c46a3c04df78ba7cc",
+    "size": 11055021,
     "date": "2026-12-10",
     "notes": {
       "lv": [
-        "Magnific izmaksas saņemšanas diena tagad ir diena, kad Analītiķis rēķinu pirmo reizi redz sarakstā “Paid Invoices” (62.08 € — 10.12.), nevis aptuveni 9 dienas pēc rēķina datuma."
+        "Magnific izmaksu lapu Analītiķis tagad atver katrā atjaunošanā no mēneša 4. datuma, līdz šī mēneša izmaksa ir redzēta (agrāk 10.–14. datumā tā netika atvērta, tāpēc izmaksātais rēķins vēl rādījās kā gaidošs)."
       ],
       "en": [
-        "Magnific izmaksas saņemšanas diena tagad ir diena, kad Analītiķis rēķinu pirmo reizi redz sarakstā “Paid Invoices” (62.08 € — 10.12.), nevis aptuveni 9 dienas pēc rēķina datuma."
+        "Magnific izmaksu lapu Analītiķis tagad atver katrā atjaunošanā no mēneša 4. datuma, līdz šī mēneša izmaksa ir redzēta (agrāk 10.–14. datumā tā netika atvērta, tāpēc izmaksātais rēķins vēl rādījās kā gaidošs)."
       ]
     }
   },
   "history": [
+    {
+      "version": "0.3.1-test140",
+      "date": "2026-12-10",
+      "notes": {
+        "lv": [
+          "Magnific izmaksu lapu Analītiķis tagad atver katrā atjaunošanā no mēneša 4. datuma, līdz šī mēneša izmaksa ir redzēta (agrāk 10.–14. datumā tā netika atvērta, tāpēc izmaksātais rēķins vēl rādījās kā gaidošs)."
+        ],
+        "en": [
+          "Magnific izmaksu lapu Analītiķis tagad atver katrā atjaunošanā no mēneša 4. datuma, līdz šī mēneša izmaksa ir redzēta (agrāk 10.–14. datumā tā netika atvērta, tāpēc izmaksātais rēķins vēl rādījās kā gaidošs)."
+        ]
+      }
+    },
     {
       "version": "0.3.1-test139",
       "date": "2026-12-10",
@@ -500,24 +512,6 @@
         "en": [
           "Pārskata tabula: ritjosla vairs neuzliekas skaitļiem, labajā malā atstarpe.",
           "Pārskata grafikā “Grafika iespējas” pārsauktas par “Opcijas”."
-        ]
-      }
-    },
-    {
-      "version": "0.3.1-test100",
-      "date": "2026-11-21",
-      "notes": {
-        "lv": [
-          "Pārskata grafiks: blakus periodam četri skati — stabiņi, līnijas (taisnas, katrs punkts — īstā dienas vērtība), riņķis (aģentūru daļa periodā) un tabula. “Grafika iespējas”: vertikālā skala un brīvdienu iezīmēšana mēneša skatā.",
-          "Leģendā aģentūras var izslēgt un ieslēgt: klikšķis — ieslēgt/izslēgt (izslēgtā paliek vietā, bez krāsainā punktiņa), dubultklikšķis — tikai šī, vēlreiz — atkal visas. Ienākumi, lejupielādes un RPD rēķinās tikai ieslēgtajām. Izvēli programma atceras.",
-          "Pārskata tabula ietilpst loga platumā — “Kopā” un lejupielāžu kolonna vairs nepazūd aiz malas, starp dienu un pirmo aģentūru nav lieka tukšuma.",
-          "Atjaunošanas beigu paziņojumos tagad ir visas aģentūras un visas kļūdas — arī Chromium aģentūru (agrāk tikai pēdējās, Shutterstock, daļas)."
-        ],
-        "en": [
-          "Pārskata grafiks: blakus periodam četri skati — stabiņi, līnijas (taisnas, katrs punkts — īstā dienas vērtība), riņķis (aģentūru daļa periodā) un tabula. “Grafika iespējas”: vertikālā skala un brīvdienu iezīmēšana mēneša skatā.",
-          "Leģendā aģentūras var izslēgt un ieslēgt: klikšķis — ieslēgt/izslēgt (izslēgtā paliek vietā, bez krāsainā punktiņa), dubultklikšķis — tikai šī, vēlreiz — atkal visas. Ienākumi, lejupielādes un RPD rēķinās tikai ieslēgtajām. Izvēli programma atceras.",
-          "Pārskata tabula ietilpst loga platumā — “Kopā” un lejupielāžu kolonna vairs nepazūd aiz malas, starp dienu un pirmo aģentūru nav lieka tukšuma.",
-          "Atjaunošanas beigu paziņojumos tagad ir visas aģentūras un visas kļūdas — arī Chromium aģentūru (agrāk tikai pēdējās, Shutterstock, daļas)."
         ]
       }
     }
