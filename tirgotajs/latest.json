@@ -1,24 +1,36 @@
 {
   "test": {
-    "version": "0.1.0-test51",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/tirgotajs/tirgotajs-0.1.0-test51.zip",
-    "sha256": "91b48dea7c7d127bb84a20964ea73818ecb34adc52bfea9159af9ff4c7169f50",
-    "size": 6907216,
-    "date": "2026-12-04",
+    "version": "0.1.0-test52",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/tirgotajs/tirgotajs-0.1.0-test52.zip",
+    "sha256": "e5a0299b757857a6787ceda951a80fa6d97adfb597ef3aeacbcde2d820e991cf",
+    "size": 6917205,
+    "date": "2026-12-10",
     "notes": {
       "lv": [
-        "Jaukts komplekts: FTP nesūta citas kategorijas bildes (RF bildes ED komplektā).",
-        "Ar roku pārvietotai bildei atzīme \"augšupielādēts\" noņemta — sūtīs no jaunā komplekta.",
-        "Rīta atskaite: aģentūra bez sūtāmām bildēm skaitās nokārtota — josla vairs neiestrēgst."
+        "Tukšās NAS sūtījumu mapes (arī tukšas RF/ED apakšmapes un gada mapes) dežūras dators dzēš pats kopā ar Vārdotāja manifestu — tikai, ja nav palicis neviens bildes, RAW, xmp vai cits fails.",
+        "Manifesta kopija paliek Google un Tirgotāja datu mapē; komplektu joprojām var atgriezt uz NAS."
       ],
       "en": [
-        "Jaukts komplekts: FTP nesūta citas kategorijas bildes (RF bildes ED komplektā).",
-        "Ar roku pārvietotai bildei atzīme \"augšupielādēts\" noņemta — sūtīs no jaunā komplekta.",
-        "Rīta atskaite: aģentūra bez sūtāmām bildēm skaitās nokārtota — josla vairs neiestrēgst."
+        "Tukšās NAS sūtījumu mapes (arī tukšas RF/ED apakšmapes un gada mapes) dežūras dators dzēš pats kopā ar Vārdotāja manifestu — tikai, ja nav palicis neviens bildes, RAW, xmp vai cits fails.",
+        "Manifesta kopija paliek Google un Tirgotāja datu mapē; komplektu joprojām var atgriezt uz NAS."
       ]
     }
   },
   "history": [
+    {
+      "version": "0.1.0-test52",
+      "date": "2026-12-10",
+      "notes": {
+        "lv": [
+          "Tukšās NAS sūtījumu mapes (arī tukšas RF/ED apakšmapes un gada mapes) dežūras dators dzēš pats kopā ar Vārdotāja manifestu — tikai, ja nav palicis neviens bildes, RAW, xmp vai cits fails.",
+          "Manifesta kopija paliek Google un Tirgotāja datu mapē; komplektu joprojām var atgriezt uz NAS."
+        ],
+        "en": [
+          "Tukšās NAS sūtījumu mapes (arī tukšas RF/ED apakšmapes un gada mapes) dežūras dators dzēš pats kopā ar Vārdotāja manifestu — tikai, ja nav palicis neviens bildes, RAW, xmp vai cits fails.",
+          "Manifesta kopija paliek Google un Tirgotāja datu mapē; komplektu joprojām var atgriezt uz NAS."
+        ]
+      }
+    },
     {
       "version": "0.1.0-test51",
       "date": "2026-12-04",
@@ -572,20 +584,6 @@
         "en": [
           "Jauna cilne \"Atlasīt pašam\": režģis ar izmēra slīdni, filtri, liela bilde (dubultklikšķis/atstarpe), ≈ gandrīz vienādās, \"Izveidot komplektu\" / \"Pievienot komplektam\".",
           "Komplekta ieteikumā — liela bilde ar dubultklikšķi."
-        ]
-      }
-    },
-    {
-      "version": "0.1.0-test12",
-      "date": "2026-11-05",
-      "notes": {
-        "lv": [
-          "Sērijas bez manifesta sērijas mapē (no Mac caur Synology Drive) — manifests no kopējās mapes \"Manifesti\".",
-          "Manifesta mape \"_fotostokeris\" (bez punkta); vecās \".fotostokeris\" joprojām lasa."
-        ],
-        "en": [
-          "Sērijas bez manifesta sērijas mapē (no Mac caur Synology Drive) — manifests no kopējās mapes \"Manifesti\".",
-          "Manifesta mape \"_fotostokeris\" (bez punkta); vecās \".fotostokeris\" joprojām lasa."
         ]
       }
     }
