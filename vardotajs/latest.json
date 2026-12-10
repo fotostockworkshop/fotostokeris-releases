@@ -1,20 +1,32 @@
 {
   "test": {
-    "version": "0.9.0-test29",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/vardotajs/vardotajs-0.9.0-test29.zip",
-    "sha256": "0cecb872698b1a437a7018b7c54fec5a6c5c7fa33d12bb2e69c2bab2ed96388e",
-    "size": 10193123,
+    "version": "0.9.0-test30",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/vardotajs/vardotajs-0.9.0-test30.zip",
+    "sha256": "593daec5887658abdb965acc8714b004fbe4f438d52f0809c2a6e9dd8fdcc764",
+    "size": 10194294,
     "date": "2026-12-10",
     "notes": {
       "lv": [
-        "“Noņemt AI atzīmi” strādā arī NAS sūtījumā — manifests un Google kopija atjaunojas pati (jauns izmērs un kontrolsumma); Tirgotāja komplektos OneDrive bildes netiek mainītas"
+        "Bildes ar AI labošanas pēdām sīktēlu režģī tagad violetas (ne oranžas kā ✂ bildes) — uzreiz redzamas"
       ],
       "en": [
-        "“Noņemt AI atzīmi” strādā arī NAS sūtījumā — manifests un Google kopija atjaunojas pati (jauns izmērs un kontrolsumma); Tirgotāja komplektos OneDrive bildes netiek mainītas"
+        "Bildes ar AI labošanas pēdām sīktēlu režģī tagad violetas (ne oranžas kā ✂ bildes) — uzreiz redzamas"
       ]
     }
   },
   "history": [
+    {
+      "version": "0.9.0-test30",
+      "date": "2026-12-10",
+      "notes": {
+        "lv": [
+          "Bildes ar AI labošanas pēdām sīktēlu režģī tagad violetas (ne oranžas kā ✂ bildes) — uzreiz redzamas"
+        ],
+        "en": [
+          "Bildes ar AI labošanas pēdām sīktēlu režģī tagad violetas (ne oranžas kā ✂ bildes) — uzreiz redzamas"
+        ]
+      }
+    },
     {
       "version": "0.9.0-test29",
       "date": "2026-12-10",
