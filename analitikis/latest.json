@@ -1,20 +1,32 @@
 {
   "test": {
-    "version": "0.3.1-test140",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test140.zip",
-    "sha256": "aad5786871656284dbd803b3174a7ccf267ea5312498e74c46a3c04df78ba7cc",
-    "size": 11055021,
+    "version": "0.3.1-test141",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test141.zip",
+    "sha256": "3d6a9ac29798d178ae8b609b587c2fe0ed51eef98790f6b19b50e702e73c520f",
+    "size": 11056974,
     "date": "2026-12-10",
     "notes": {
       "lv": [
-        "Magnific izmaksu lapu Analītiķis tagad atver katrā atjaunošanā no mēneša 4. datuma, līdz šī mēneša izmaksa ir redzēta (agrāk 10.–14. datumā tā netika atvērta, tāpēc izmaksātais rēķins vēl rādījās kā gaidošs)."
+        "Izlabota ielogošanās cilpa (Mac, kopš test130): ja aģentūras lapa ielādējās lēni (>10 s), programma varēja pazaudēt savācēja ziņas un pēc ~45 s sākt bezjēdzīgi “ielogoties”, lai gan jau bija ielogojies. Tagad tā gaida to pašu lapas atbildi un neko nepazaudē."
       ],
       "en": [
-        "Magnific izmaksu lapu Analītiķis tagad atver katrā atjaunošanā no mēneša 4. datuma, līdz šī mēneša izmaksa ir redzēta (agrāk 10.–14. datumā tā netika atvērta, tāpēc izmaksātais rēķins vēl rādījās kā gaidošs)."
+        "Izlabota ielogošanās cilpa (Mac, kopš test130): ja aģentūras lapa ielādējās lēni (>10 s), programma varēja pazaudēt savācēja ziņas un pēc ~45 s sākt bezjēdzīgi “ielogoties”, lai gan jau bija ielogojies. Tagad tā gaida to pašu lapas atbildi un neko nepazaudē."
       ]
     }
   },
   "history": [
+    {
+      "version": "0.3.1-test141",
+      "date": "2026-12-10",
+      "notes": {
+        "lv": [
+          "Izlabota ielogošanās cilpa (Mac, kopš test130): ja aģentūras lapa ielādējās lēni (>10 s), programma varēja pazaudēt savācēja ziņas un pēc ~45 s sākt bezjēdzīgi “ielogoties”, lai gan jau bija ielogojies. Tagad tā gaida to pašu lapas atbildi un neko nepazaudē."
+        ],
+        "en": [
+          "Izlabota ielogošanās cilpa (Mac, kopš test130): ja aģentūras lapa ielādējās lēni (>10 s), programma varēja pazaudēt savācēja ziņas un pēc ~45 s sākt bezjēdzīgi “ielogoties”, lai gan jau bija ielogojies. Tagad tā gaida to pašu lapas atbildi un neko nepazaudē."
+        ]
+      }
+    },
     {
       "version": "0.3.1-test140",
       "date": "2026-12-10",
@@ -498,20 +510,6 @@
         ],
         "en": [
           "Jauna aģentūru krāsu palete: katrai aģentūrai skaidri atšķirīgs tonis (iStock — tīri dzeltena, Depositphotos — tumši sarkana, vairs nav vairāku līdzīgu zaļo un oranžo). Adobe Stock tagad zaļa, Envato zila. Gaišajā tēmā krāsas tumšākas, tumšajās — spilgtākas."
-        ]
-      }
-    },
-    {
-      "version": "0.3.1-test101",
-      "date": "2026-11-21",
-      "notes": {
-        "lv": [
-          "Pārskata tabula: ritjosla vairs neuzliekas skaitļiem, labajā malā atstarpe.",
-          "Pārskata grafikā “Grafika iespējas” pārsauktas par “Opcijas”."
-        ],
-        "en": [
-          "Pārskata tabula: ritjosla vairs neuzliekas skaitļiem, labajā malā atstarpe.",
-          "Pārskata grafikā “Grafika iespējas” pārsauktas par “Opcijas”."
         ]
       }
     }
