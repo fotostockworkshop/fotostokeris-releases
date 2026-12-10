@@ -1,22 +1,40 @@
 {
   "test": {
-    "version": "0.9.0-test25",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/vardotajs/vardotajs-0.9.0-test25.zip",
-    "sha256": "0f03c797cd5c6289d971290076a33116a1a2b63fe03fccdaa9fbe9412bbca115",
-    "size": 10163457,
-    "date": "2026-11-24",
+    "version": "0.9.0-test26",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/vardotajs/vardotajs-0.9.0-test26.zip",
+    "sha256": "6e8038484d2fecd96713fda74aaad805f1b4cad847bdc9bc1437195b7d40e3fd",
+    "size": 10189637,
+    "date": "2026-12-10",
     "notes": {
       "lv": [
-        "Mainot NAS sūtījumā bildes veidu (ED ⇄ RF), tekstus vai pārliekot to citā apakšmapē, sūtījuma manifests un Google diska kopija atjaunojas pati — Tirgotājs un Analītiķis redz jauno veidu",
-        "Startā tiek pārbaudīti visi NAS sūtījumi (trūkstošs manifests — izveidots, novecojis — atjaunots); poga “Manifests” NAS mapē atjauno visu sūtījumu"
+        "AI labošanas pēdas: bildēm, kurās lietots Lightroom/Photoshop “Remove” ar Generative AI vai ir Content Credentials saite, sīktēlā dzeltena zīmīte “AI”; filtrs “AI labošanas pēdas”",
+        "Redaktorā josla ar paskaidrojumu: “Rādīt laukumus” (lielajā skatā iezīmēts, kur AI strādāja; H — slēpt/rādīt) un “Noņemt AI atzīmi” (bilde, teksti un vieta paliek)",
+        "“Uz iesniegšanu”: bildēm ar AI pēdām katrai var izvēlēties — sūtīt, kā ir / noņemt atzīmi / atlikt"
       ],
       "en": [
-        "Mainot NAS sūtījumā bildes veidu (ED ⇄ RF), tekstus vai pārliekot to citā apakšmapē, sūtījuma manifests un Google diska kopija atjaunojas pati — Tirgotājs un Analītiķis redz jauno veidu",
-        "Startā tiek pārbaudīti visi NAS sūtījumi (trūkstošs manifests — izveidots, novecojis — atjaunots); poga “Manifests” NAS mapē atjauno visu sūtījumu"
+        "AI labošanas pēdas: bildēm, kurās lietots Lightroom/Photoshop “Remove” ar Generative AI vai ir Content Credentials saite, sīktēlā dzeltena zīmīte “AI”; filtrs “AI labošanas pēdas”",
+        "Redaktorā josla ar paskaidrojumu: “Rādīt laukumus” (lielajā skatā iezīmēts, kur AI strādāja; H — slēpt/rādīt) un “Noņemt AI atzīmi” (bilde, teksti un vieta paliek)",
+        "“Uz iesniegšanu”: bildēm ar AI pēdām katrai var izvēlēties — sūtīt, kā ir / noņemt atzīmi / atlikt"
       ]
     }
   },
   "history": [
+    {
+      "version": "0.9.0-test26",
+      "date": "2026-12-10",
+      "notes": {
+        "lv": [
+          "AI labošanas pēdas: bildēm, kurās lietots Lightroom/Photoshop “Remove” ar Generative AI vai ir Content Credentials saite, sīktēlā dzeltena zīmīte “AI”; filtrs “AI labošanas pēdas”",
+          "Redaktorā josla ar paskaidrojumu: “Rādīt laukumus” (lielajā skatā iezīmēts, kur AI strādāja; H — slēpt/rādīt) un “Noņemt AI atzīmi” (bilde, teksti un vieta paliek)",
+          "“Uz iesniegšanu”: bildēm ar AI pēdām katrai var izvēlēties — sūtīt, kā ir / noņemt atzīmi / atlikt"
+        ],
+        "en": [
+          "AI labošanas pēdas: bildēm, kurās lietots Lightroom/Photoshop “Remove” ar Generative AI vai ir Content Credentials saite, sīktēlā dzeltena zīmīte “AI”; filtrs “AI labošanas pēdas”",
+          "Redaktorā josla ar paskaidrojumu: “Rādīt laukumus” (lielajā skatā iezīmēts, kur AI strādāja; H — slēpt/rādīt) un “Noņemt AI atzīmi” (bilde, teksti un vieta paliek)",
+          "“Uz iesniegšanu”: bildēm ar AI pēdām katrai var izvēlēties — sūtīt, kā ir / noņemt atzīmi / atlikt"
+        ]
+      }
+    },
     {
       "version": "0.9.0-test25",
       "date": "2026-11-24",
