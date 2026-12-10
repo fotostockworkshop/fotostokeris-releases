@@ -1,20 +1,32 @@
 {
   "test": {
-    "version": "0.9.0-test28",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/vardotajs/vardotajs-0.9.0-test28.zip",
-    "sha256": "e6f9b32295ecbe668523d0ce6525a0104646dbc4e2d82770441aa53c60e953fa",
-    "size": 10191425,
+    "version": "0.9.0-test29",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/vardotajs/vardotajs-0.9.0-test29.zip",
+    "sha256": "0cecb872698b1a437a7018b7c54fec5a6c5c7fa33d12bb2e69c2bab2ed96388e",
+    "size": 10193123,
     "date": "2026-12-10",
     "notes": {
       "lv": [
-        "Labota kļūda “path is on mount 'D:', start on mount 'N:'” darba datorā, saglabājot bildes uz cita diska nekā iesniegšanai gatavā mape"
+        "“Noņemt AI atzīmi” strādā arī NAS sūtījumā — manifests un Google kopija atjaunojas pati (jauns izmērs un kontrolsumma); Tirgotāja komplektos OneDrive bildes netiek mainītas"
       ],
       "en": [
-        "Labota kļūda “path is on mount 'D:', start on mount 'N:'” darba datorā, saglabājot bildes uz cita diska nekā iesniegšanai gatavā mape"
+        "“Noņemt AI atzīmi” strādā arī NAS sūtījumā — manifests un Google kopija atjaunojas pati (jauns izmērs un kontrolsumma); Tirgotāja komplektos OneDrive bildes netiek mainītas"
       ]
     }
   },
   "history": [
+    {
+      "version": "0.9.0-test29",
+      "date": "2026-12-10",
+      "notes": {
+        "lv": [
+          "“Noņemt AI atzīmi” strādā arī NAS sūtījumā — manifests un Google kopija atjaunojas pati (jauns izmērs un kontrolsumma); Tirgotāja komplektos OneDrive bildes netiek mainītas"
+        ],
+        "en": [
+          "“Noņemt AI atzīmi” strādā arī NAS sūtījumā — manifests un Google kopija atjaunojas pati (jauns izmērs un kontrolsumma); Tirgotāja komplektos OneDrive bildes netiek mainītas"
+        ]
+      }
+    },
     {
       "version": "0.9.0-test28",
       "date": "2026-12-10",
