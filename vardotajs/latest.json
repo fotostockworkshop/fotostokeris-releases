@@ -1,20 +1,32 @@
 {
   "test": {
-    "version": "0.9.0-test27",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/vardotajs/vardotajs-0.9.0-test27.zip",
-    "sha256": "4bb5e0d48bb977b03aaccfc9dd728dac6dbe64fda46fdcdb645dc41759821e54",
-    "size": 10190739,
+    "version": "0.9.0-test28",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/vardotajs/vardotajs-0.9.0-test28.zip",
+    "sha256": "e6f9b32295ecbe668523d0ce6525a0104646dbc4e2d82770441aa53c60e953fa",
+    "size": 10191425,
     "date": "2026-12-10",
     "notes": {
       "lv": [
-        "“Noņemt AI atzīmi” strādā arī ar jaunākā Lightroom failiem (AI laukumi tur glabājas citā vietā); šo bilžu laukumi redzami arī lielajā skatā"
+        "Labota kļūda “path is on mount 'D:', start on mount 'N:'” darba datorā, saglabājot bildes uz cita diska nekā iesniegšanai gatavā mape"
       ],
       "en": [
-        "“Noņemt AI atzīmi” strādā arī ar jaunākā Lightroom failiem (AI laukumi tur glabājas citā vietā); šo bilžu laukumi redzami arī lielajā skatā"
+        "Labota kļūda “path is on mount 'D:', start on mount 'N:'” darba datorā, saglabājot bildes uz cita diska nekā iesniegšanai gatavā mape"
       ]
     }
   },
   "history": [
+    {
+      "version": "0.9.0-test28",
+      "date": "2026-12-10",
+      "notes": {
+        "lv": [
+          "Labota kļūda “path is on mount 'D:', start on mount 'N:'” darba datorā, saglabājot bildes uz cita diska nekā iesniegšanai gatavā mape"
+        ],
+        "en": [
+          "Labota kļūda “path is on mount 'D:', start on mount 'N:'” darba datorā, saglabājot bildes uz cita diska nekā iesniegšanai gatavā mape"
+        ]
+      }
+    },
     {
       "version": "0.9.0-test27",
       "date": "2026-12-10",
