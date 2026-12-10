@@ -1,24 +1,32 @@
 {
   "test": {
-    "version": "0.9.0-test26",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/vardotajs/vardotajs-0.9.0-test26.zip",
-    "sha256": "6e8038484d2fecd96713fda74aaad805f1b4cad847bdc9bc1437195b7d40e3fd",
-    "size": 10189637,
+    "version": "0.9.0-test27",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/vardotajs/vardotajs-0.9.0-test27.zip",
+    "sha256": "4bb5e0d48bb977b03aaccfc9dd728dac6dbe64fda46fdcdb645dc41759821e54",
+    "size": 10190739,
     "date": "2026-12-10",
     "notes": {
       "lv": [
-        "AI labošanas pēdas: bildēm, kurās lietots Lightroom/Photoshop “Remove” ar Generative AI vai ir Content Credentials saite, sīktēlā dzeltena zīmīte “AI”; filtrs “AI labošanas pēdas”",
-        "Redaktorā josla ar paskaidrojumu: “Rādīt laukumus” (lielajā skatā iezīmēts, kur AI strādāja; H — slēpt/rādīt) un “Noņemt AI atzīmi” (bilde, teksti un vieta paliek)",
-        "“Uz iesniegšanu”: bildēm ar AI pēdām katrai var izvēlēties — sūtīt, kā ir / noņemt atzīmi / atlikt"
+        "“Noņemt AI atzīmi” strādā arī ar jaunākā Lightroom failiem (AI laukumi tur glabājas citā vietā); šo bilžu laukumi redzami arī lielajā skatā"
       ],
       "en": [
-        "AI labošanas pēdas: bildēm, kurās lietots Lightroom/Photoshop “Remove” ar Generative AI vai ir Content Credentials saite, sīktēlā dzeltena zīmīte “AI”; filtrs “AI labošanas pēdas”",
-        "Redaktorā josla ar paskaidrojumu: “Rādīt laukumus” (lielajā skatā iezīmēts, kur AI strādāja; H — slēpt/rādīt) un “Noņemt AI atzīmi” (bilde, teksti un vieta paliek)",
-        "“Uz iesniegšanu”: bildēm ar AI pēdām katrai var izvēlēties — sūtīt, kā ir / noņemt atzīmi / atlikt"
+        "“Noņemt AI atzīmi” strādā arī ar jaunākā Lightroom failiem (AI laukumi tur glabājas citā vietā); šo bilžu laukumi redzami arī lielajā skatā"
       ]
     }
   },
   "history": [
+    {
+      "version": "0.9.0-test27",
+      "date": "2026-12-10",
+      "notes": {
+        "lv": [
+          "“Noņemt AI atzīmi” strādā arī ar jaunākā Lightroom failiem (AI laukumi tur glabājas citā vietā); šo bilžu laukumi redzami arī lielajā skatā"
+        ],
+        "en": [
+          "“Noņemt AI atzīmi” strādā arī ar jaunākā Lightroom failiem (AI laukumi tur glabājas citā vietā); šo bilžu laukumi redzami arī lielajā skatā"
+        ]
+      }
+    },
     {
       "version": "0.9.0-test26",
       "date": "2026-12-10",
