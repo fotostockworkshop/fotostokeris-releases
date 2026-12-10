@@ -1,20 +1,32 @@
 {
   "test": {
-    "version": "0.3.1-test138",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test138.zip",
-    "sha256": "2a58bce012954e6eb0b928df186e52356b46403b73e44232b53d6ee7c94656aa",
-    "size": 11052745,
-    "date": "2026-12-09",
+    "version": "0.3.1-test139",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test139.zip",
+    "sha256": "8c03da398e451db324359fdf32a8f9088e2b25e160b6be297a3d3330770021cf",
+    "size": 11054345,
+    "date": "2026-12-10",
     "notes": {
       "lv": [
-        "Pēc izietas cilvēka pārbaudes (piem. Ingram) programma atkal pati ielogojas — test134–137 tā palika gaidīt, un ielogošanās neizdevās."
+        "Magnific izmaksas saņemšanas diena tagad ir diena, kad Analītiķis rēķinu pirmo reizi redz sarakstā “Paid Invoices” (62.08 € — 10.12.), nevis aptuveni 9 dienas pēc rēķina datuma."
       ],
       "en": [
-        "Pēc izietas cilvēka pārbaudes (piem. Ingram) programma atkal pati ielogojas — test134–137 tā palika gaidīt, un ielogošanās neizdevās."
+        "Magnific izmaksas saņemšanas diena tagad ir diena, kad Analītiķis rēķinu pirmo reizi redz sarakstā “Paid Invoices” (62.08 € — 10.12.), nevis aptuveni 9 dienas pēc rēķina datuma."
       ]
     }
   },
   "history": [
+    {
+      "version": "0.3.1-test139",
+      "date": "2026-12-10",
+      "notes": {
+        "lv": [
+          "Magnific izmaksas saņemšanas diena tagad ir diena, kad Analītiķis rēķinu pirmo reizi redz sarakstā “Paid Invoices” (62.08 € — 10.12.), nevis aptuveni 9 dienas pēc rēķina datuma."
+        ],
+        "en": [
+          "Magnific izmaksas saņemšanas diena tagad ir diena, kad Analītiķis rēķinu pirmo reizi redz sarakstā “Paid Invoices” (62.08 € — 10.12.), nevis aptuveni 9 dienas pēc rēķina datuma."
+        ]
+      }
+    },
     {
       "version": "0.3.1-test138",
       "date": "2026-12-09",
@@ -506,18 +518,6 @@
           "Leģendā aģentūras var izslēgt un ieslēgt: klikšķis — ieslēgt/izslēgt (izslēgtā paliek vietā, bez krāsainā punktiņa), dubultklikšķis — tikai šī, vēlreiz — atkal visas. Ienākumi, lejupielādes un RPD rēķinās tikai ieslēgtajām. Izvēli programma atceras.",
           "Pārskata tabula ietilpst loga platumā — “Kopā” un lejupielāžu kolonna vairs nepazūd aiz malas, starp dienu un pirmo aģentūru nav lieka tukšuma.",
           "Atjaunošanas beigu paziņojumos tagad ir visas aģentūras un visas kļūdas — arī Chromium aģentūru (agrāk tikai pēdējās, Shutterstock, daļas)."
-        ]
-      }
-    },
-    {
-      "version": "0.3.1-test99",
-      "date": "2026-11-21",
-      "notes": {
-        "lv": [
-          "Zaļā josla “Jaunas kopš iepriekšējās atjaunošanas” tagad rāda visu aģentūru jaunās pārdošanas — agrāk Shutterstock atjaunošana (tā notiek pēc Chromium aģentūrām) nodzēsa Adobe, Dreamstime u.c. jaunās pārdošanas, un joslā palika tikai Shutterstock."
-        ],
-        "en": [
-          "Zaļā josla “Jaunas kopš iepriekšējās atjaunošanas” tagad rāda visu aģentūru jaunās pārdošanas — agrāk Shutterstock atjaunošana (tā notiek pēc Chromium aģentūrām) nodzēsa Adobe, Dreamstime u.c. jaunās pārdošanas, un joslā palika tikai Shutterstock."
         ]
       }
     }
