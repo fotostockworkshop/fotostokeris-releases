@@ -1,20 +1,32 @@
 {
   "test": {
-    "version": "0.3.1-test141",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test141.zip",
-    "sha256": "3d6a9ac29798d178ae8b609b587c2fe0ed51eef98790f6b19b50e702e73c520f",
-    "size": 11056974,
-    "date": "2026-12-10",
+    "version": "0.3.1-test142",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test142.zip",
+    "sha256": "ab219bac9c8316fa3a7772aedce95e94657a3cd9a5b494765c4f9b3d4e3a3b4d",
+    "size": 11058128,
+    "date": "2026-12-16",
     "notes": {
       "lv": [
-        "Izlabota ielogošanās cilpa (Mac, kopš test130): ja aģentūras lapa ielādējās lēni (>10 s), programma varēja pazaudēt savācēja ziņas un pēc ~45 s sākt bezjēdzīgi “ielogoties”, lai gan jau bija ielogojies. Tagad tā gaida to pašu lapas atbildi un neko nepazaudē."
+        "Dreamstime: ja Dreamstime atsaka bilžu statusu lapu (HTTP 403), programma statusus šoreiz izlaiž un turpina, nevis bezgalīgi mēģina “ielogoties” (Mac 15.12. — 10 minūšu cilpa, lai gan biji ielogojies)."
       ],
       "en": [
-        "Izlabota ielogošanās cilpa (Mac, kopš test130): ja aģentūras lapa ielādējās lēni (>10 s), programma varēja pazaudēt savācēja ziņas un pēc ~45 s sākt bezjēdzīgi “ielogoties”, lai gan jau bija ielogojies. Tagad tā gaida to pašu lapas atbildi un neko nepazaudē."
+        "Dreamstime: ja Dreamstime atsaka bilžu statusu lapu (HTTP 403), programma statusus šoreiz izlaiž un turpina, nevis bezgalīgi mēģina “ielogoties” (Mac 15.12. — 10 minūšu cilpa, lai gan biji ielogojies)."
       ]
     }
   },
   "history": [
+    {
+      "version": "0.3.1-test142",
+      "date": "2026-12-16",
+      "notes": {
+        "lv": [
+          "Dreamstime: ja Dreamstime atsaka bilžu statusu lapu (HTTP 403), programma statusus šoreiz izlaiž un turpina, nevis bezgalīgi mēģina “ielogoties” (Mac 15.12. — 10 minūšu cilpa, lai gan biji ielogojies)."
+        ],
+        "en": [
+          "Dreamstime: ja Dreamstime atsaka bilžu statusu lapu (HTTP 403), programma statusus šoreiz izlaiž un turpina, nevis bezgalīgi mēģina “ielogoties” (Mac 15.12. — 10 minūšu cilpa, lai gan biji ielogojies)."
+        ]
+      }
+    },
     {
       "version": "0.3.1-test141",
       "date": "2026-12-10",
@@ -498,18 +510,6 @@
         "en": [
           "Bilžu apvienošana pēc izskata (kā Microstockr Match): Iestatījumi → “Apvienot identiskās bildes” → **Apvienot visas** salīdzina visu pārdoto bilžu sīktēlus visās aģentūrās un apvieno identiskās (katra aģentūra vienā bildē vienreiz — sērijas netiek sajauktas); **Atcelt automātiskās apvienošanas** — atceļ tikai programmas apvienojumus, tavi lēmumi paliek.",
           "Bildes detaļās (Labākās / Pārdošanas → bilde) — rinda ar visiem apvienotajiem sīktēliem: aģentūra, summa, lejupielādes. Uzbraucot ar peli — **Atdalīt** (bilde vairs netiks apvienota ar pārējām). **Atrast tādu pašu** — līdzīgākās bildes citās aģentūrās; atzīmē un **Pievienot**."
-        ]
-      }
-    },
-    {
-      "version": "0.3.1-test102",
-      "date": "2026-11-21",
-      "notes": {
-        "lv": [
-          "Jauna aģentūru krāsu palete: katrai aģentūrai skaidri atšķirīgs tonis (iStock — tīri dzeltena, Depositphotos — tumši sarkana, vairs nav vairāku līdzīgu zaļo un oranžo). Adobe Stock tagad zaļa, Envato zila. Gaišajā tēmā krāsas tumšākas, tumšajās — spilgtākas."
-        ],
-        "en": [
-          "Jauna aģentūru krāsu palete: katrai aģentūrai skaidri atšķirīgs tonis (iStock — tīri dzeltena, Depositphotos — tumši sarkana, vairs nav vairāku līdzīgu zaļo un oranžo). Adobe Stock tagad zaļa, Envato zila. Gaišajā tēmā krāsas tumšākas, tumšajās — spilgtākas."
         ]
       }
     }
