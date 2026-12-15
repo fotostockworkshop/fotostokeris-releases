@@ -1,20 +1,40 @@
 {
   "test": {
-    "version": "0.9.0-test30",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/vardotajs/vardotajs-0.9.0-test30.zip",
-    "sha256": "593daec5887658abdb965acc8714b004fbe4f438d52f0809c2a6e9dd8fdcc764",
-    "size": 10194294,
-    "date": "2026-12-10",
+    "version": "0.9.0-test31",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/vardotajs/vardotajs-0.9.0-test31.zip",
+    "sha256": "372ca62f3497dfaa5b5800e768b3ebf622aaa18f3bcae387bd315c1c214e6a08",
+    "size": 10204809,
+    "date": "2026-12-15",
     "notes": {
       "lv": [
-        "Bildes ar AI labošanas pēdām sīktēlu režģī tagad violetas (ne oranžas kā ✂ bildes) — uzreiz redzamas"
+        "ED aprakstu sākums vairs nekad nav ar visiem lielajiem burtiem: “Kintamani, Bali, Indonesia – September 21 2026: …”; vecos Vārdotājs, saglabājot bildi, pārraksta pats",
+        "Tekstos vairs nav vārdu ar apostrofu (“Bali's” → “Bali”, “don't” → “do not”)",
+        "Darba datorā vienreiz izlabo jau NAS esošās, vēl neiesniegtās bildes (ED sākums, apostrofi); manifesti un Google kopija atjaunojas līdzi"
       ],
       "en": [
-        "Bildes ar AI labošanas pēdām sīktēlu režģī tagad violetas (ne oranžas kā ✂ bildes) — uzreiz redzamas"
+        "ED aprakstu sākums vairs nekad nav ar visiem lielajiem burtiem: “Kintamani, Bali, Indonesia – September 21 2026: …”; vecos Vārdotājs, saglabājot bildi, pārraksta pats",
+        "Tekstos vairs nav vārdu ar apostrofu (“Bali's” → “Bali”, “don't” → “do not”)",
+        "Darba datorā vienreiz izlabo jau NAS esošās, vēl neiesniegtās bildes (ED sākums, apostrofi); manifesti un Google kopija atjaunojas līdzi"
       ]
     }
   },
   "history": [
+    {
+      "version": "0.9.0-test31",
+      "date": "2026-12-15",
+      "notes": {
+        "lv": [
+          "ED aprakstu sākums vairs nekad nav ar visiem lielajiem burtiem: “Kintamani, Bali, Indonesia – September 21 2026: …”; vecos Vārdotājs, saglabājot bildi, pārraksta pats",
+          "Tekstos vairs nav vārdu ar apostrofu (“Bali's” → “Bali”, “don't” → “do not”)",
+          "Darba datorā vienreiz izlabo jau NAS esošās, vēl neiesniegtās bildes (ED sākums, apostrofi); manifesti un Google kopija atjaunojas līdzi"
+        ],
+        "en": [
+          "ED aprakstu sākums vairs nekad nav ar visiem lielajiem burtiem: “Kintamani, Bali, Indonesia – September 21 2026: …”; vecos Vārdotājs, saglabājot bildi, pārraksta pats",
+          "Tekstos vairs nav vārdu ar apostrofu (“Bali's” → “Bali”, “don't” → “do not”)",
+          "Darba datorā vienreiz izlabo jau NAS esošās, vēl neiesniegtās bildes (ED sākums, apostrofi); manifesti un Google kopija atjaunojas līdzi"
+        ]
+      }
+    },
     {
       "version": "0.9.0-test30",
       "date": "2026-12-10",
