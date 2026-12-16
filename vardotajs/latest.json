@@ -1,24 +1,32 @@
 {
   "test": {
-    "version": "0.9.0-test31",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/vardotajs/vardotajs-0.9.0-test31.zip",
-    "sha256": "372ca62f3497dfaa5b5800e768b3ebf622aaa18f3bcae387bd315c1c214e6a08",
-    "size": 10204809,
-    "date": "2026-12-15",
+    "version": "0.9.0-test32",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/vardotajs/vardotajs-0.9.0-test32.zip",
+    "sha256": "d51c6facbd68ce5dd1a38fb7da672a5ec4ea31a79719ebdda3f0c30f3fcc847c",
+    "size": 10205909,
+    "date": "2026-12-16",
     "notes": {
       "lv": [
-        "ED aprakstu sākums vairs nekad nav ar visiem lielajiem burtiem: “Kintamani, Bali, Indonesia – September 21 2026: …”; vecos Vārdotājs, saglabājot bildi, pārraksta pats",
-        "Tekstos vairs nav vārdu ar apostrofu (“Bali's” → “Bali”, “don't” → “do not”)",
-        "Darba datorā vienreiz izlabo jau NAS esošās, vēl neiesniegtās bildes (ED sākums, apostrofi); manifesti un Google kopija atjaunojas līdzi"
+        "Starp vārdiem vairs nekad nav divu atstarpju (virsraksts, apraksts, atslēgvārdi, ED piebilde); darba datorā vienreiz izlabotas arī NAS sūtījumu bildes"
       ],
       "en": [
-        "ED aprakstu sākums vairs nekad nav ar visiem lielajiem burtiem: “Kintamani, Bali, Indonesia – September 21 2026: …”; vecos Vārdotājs, saglabājot bildi, pārraksta pats",
-        "Tekstos vairs nav vārdu ar apostrofu (“Bali's” → “Bali”, “don't” → “do not”)",
-        "Darba datorā vienreiz izlabo jau NAS esošās, vēl neiesniegtās bildes (ED sākums, apostrofi); manifesti un Google kopija atjaunojas līdzi"
+        "Starp vārdiem vairs nekad nav divu atstarpju (virsraksts, apraksts, atslēgvārdi, ED piebilde); darba datorā vienreiz izlabotas arī NAS sūtījumu bildes"
       ]
     }
   },
   "history": [
+    {
+      "version": "0.9.0-test32",
+      "date": "2026-12-16",
+      "notes": {
+        "lv": [
+          "Starp vārdiem vairs nekad nav divu atstarpju (virsraksts, apraksts, atslēgvārdi, ED piebilde); darba datorā vienreiz izlabotas arī NAS sūtījumu bildes"
+        ],
+        "en": [
+          "Starp vārdiem vairs nekad nav divu atstarpju (virsraksts, apraksts, atslēgvārdi, ED piebilde); darba datorā vienreiz izlabotas arī NAS sūtījumu bildes"
+        ]
+      }
+    },
     {
       "version": "0.9.0-test31",
       "date": "2026-12-15",
