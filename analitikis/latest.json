@@ -1,20 +1,32 @@
 {
   "test": {
-    "version": "0.3.1-test142",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test142.zip",
-    "sha256": "ab219bac9c8316fa3a7772aedce95e94657a3cd9a5b494765c4f9b3d4e3a3b4d",
-    "size": 11058128,
-    "date": "2026-12-16",
+    "version": "0.3.1-test143",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test143.zip",
+    "sha256": "b7c16b13333604c5ef8bddc4df02e69462884a71e71c8b73422ace188f6e58dd",
+    "size": 11059228,
+    "date": "2026-12-17",
     "notes": {
       "lv": [
-        "Dreamstime: ja Dreamstime atsaka bilžu statusu lapu (HTTP 403), programma statusus šoreiz izlaiž un turpina, nevis bezgalīgi mēģina “ielogoties” (Mac 15.12. — 10 minūšu cilpa, lai gan biji ielogojies)."
+        "Bigstock (pārdošana slēgta): vairs nav kļūdas “pārdošanu tabula nav atrasta” — programma pārdošanas izlaiž un pārbauda tikai izmaksas un atlikumu, kā paredzēts (agrāk kļūda to apturēja pirms izmaksām)."
       ],
       "en": [
-        "Dreamstime: ja Dreamstime atsaka bilžu statusu lapu (HTTP 403), programma statusus šoreiz izlaiž un turpina, nevis bezgalīgi mēģina “ielogoties” (Mac 15.12. — 10 minūšu cilpa, lai gan biji ielogojies)."
+        "Bigstock (pārdošana slēgta): vairs nav kļūdas “pārdošanu tabula nav atrasta” — programma pārdošanas izlaiž un pārbauda tikai izmaksas un atlikumu, kā paredzēts (agrāk kļūda to apturēja pirms izmaksām)."
       ]
     }
   },
   "history": [
+    {
+      "version": "0.3.1-test143",
+      "date": "2026-12-17",
+      "notes": {
+        "lv": [
+          "Bigstock (pārdošana slēgta): vairs nav kļūdas “pārdošanu tabula nav atrasta” — programma pārdošanas izlaiž un pārbauda tikai izmaksas un atlikumu, kā paredzēts (agrāk kļūda to apturēja pirms izmaksām)."
+        ],
+        "en": [
+          "Bigstock (pārdošana slēgta): vairs nav kļūdas “pārdošanu tabula nav atrasta” — programma pārdošanas izlaiž un pārbauda tikai izmaksas un atlikumu, kā paredzēts (agrāk kļūda to apturēja pirms izmaksām)."
+        ]
+      }
+    },
     {
       "version": "0.3.1-test142",
       "date": "2026-12-16",
@@ -496,20 +508,6 @@
         ],
         "en": [
           "Apvienot visas: beigās programma pārbauda, vai no Microstockr ielasītie sīktēlu nospiedumi sakrīt ar Analītiķa nospiedumiem (bildēm, kurām ir abi). Ja sakrīt — Microstockr nospiedumi tiek lietoti kopā ar mūsējiem (arī bildēm, kuru sīktēlu vairs nevar lejupielādēt). Rezultāts — žurnālā un iestatījumos zem pogām."
-        ]
-      }
-    },
-    {
-      "version": "0.3.1-test103",
-      "date": "2026-11-21",
-      "notes": {
-        "lv": [
-          "Bilžu apvienošana pēc izskata (kā Microstockr Match): Iestatījumi → “Apvienot identiskās bildes” → **Apvienot visas** salīdzina visu pārdoto bilžu sīktēlus visās aģentūrās un apvieno identiskās (katra aģentūra vienā bildē vienreiz — sērijas netiek sajauktas); **Atcelt automātiskās apvienošanas** — atceļ tikai programmas apvienojumus, tavi lēmumi paliek.",
-          "Bildes detaļās (Labākās / Pārdošanas → bilde) — rinda ar visiem apvienotajiem sīktēliem: aģentūra, summa, lejupielādes. Uzbraucot ar peli — **Atdalīt** (bilde vairs netiks apvienota ar pārējām). **Atrast tādu pašu** — līdzīgākās bildes citās aģentūrās; atzīmē un **Pievienot**."
-        ],
-        "en": [
-          "Bilžu apvienošana pēc izskata (kā Microstockr Match): Iestatījumi → “Apvienot identiskās bildes” → **Apvienot visas** salīdzina visu pārdoto bilžu sīktēlus visās aģentūrās un apvieno identiskās (katra aģentūra vienā bildē vienreiz — sērijas netiek sajauktas); **Atcelt automātiskās apvienošanas** — atceļ tikai programmas apvienojumus, tavi lēmumi paliek.",
-          "Bildes detaļās (Labākās / Pārdošanas → bilde) — rinda ar visiem apvienotajiem sīktēliem: aģentūra, summa, lejupielādes. Uzbraucot ar peli — **Atdalīt** (bilde vairs netiks apvienota ar pārējām). **Atrast tādu pašu** — līdzīgākās bildes citās aģentūrās; atzīmē un **Pievienot**."
         ]
       }
     }
