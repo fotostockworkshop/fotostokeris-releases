@@ -1,20 +1,32 @@
 {
   "test": {
-    "version": "0.3.1-test143",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test143.zip",
-    "sha256": "b7c16b13333604c5ef8bddc4df02e69462884a71e71c8b73422ace188f6e58dd",
-    "size": 11059228,
-    "date": "2026-12-17",
+    "version": "0.3.1-test144",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test144.zip",
+    "sha256": "a786f668e294cae55284cd8cda77c6b806b4497b4c74481cb887c01a35ce5263",
+    "size": 11061077,
+    "date": "2026-12-18",
     "notes": {
       "lv": [
-        "Bigstock (pārdošana slēgta): vairs nav kļūdas “pārdošanu tabula nav atrasta” — programma pārdošanas izlaiž un pārbauda tikai izmaksas un atlikumu, kā paredzēts (agrāk kļūda to apturēja pirms izmaksām)."
+        "Pārskata summas skaidrojumā (“No kā sastāv Pārskata summa”) un “Citi ienākumi” sarakstā Shutterstock earning pools vairs netiek skaitīti divreiz (Microstockr imports + pašu nolasītie, 2022–2025 ~$294) — “nesakrīt” tagad rāda tikai īsto starpību. Pati Pārskata summa nemainās."
       ],
       "en": [
-        "Bigstock (pārdošana slēgta): vairs nav kļūdas “pārdošanu tabula nav atrasta” — programma pārdošanas izlaiž un pārbauda tikai izmaksas un atlikumu, kā paredzēts (agrāk kļūda to apturēja pirms izmaksām)."
+        "Pārskata summas skaidrojumā (“No kā sastāv Pārskata summa”) un “Citi ienākumi” sarakstā Shutterstock earning pools vairs netiek skaitīti divreiz (Microstockr imports + pašu nolasītie, 2022–2025 ~$294) — “nesakrīt” tagad rāda tikai īsto starpību. Pati Pārskata summa nemainās."
       ]
     }
   },
   "history": [
+    {
+      "version": "0.3.1-test144",
+      "date": "2026-12-18",
+      "notes": {
+        "lv": [
+          "Pārskata summas skaidrojumā (“No kā sastāv Pārskata summa”) un “Citi ienākumi” sarakstā Shutterstock earning pools vairs netiek skaitīti divreiz (Microstockr imports + pašu nolasītie, 2022–2025 ~$294) — “nesakrīt” tagad rāda tikai īsto starpību. Pati Pārskata summa nemainās."
+        ],
+        "en": [
+          "Pārskata summas skaidrojumā (“No kā sastāv Pārskata summa”) un “Citi ienākumi” sarakstā Shutterstock earning pools vairs netiek skaitīti divreiz (Microstockr imports + pašu nolasītie, 2022–2025 ~$294) — “nesakrīt” tagad rāda tikai īsto starpību. Pati Pārskata summa nemainās."
+        ]
+      }
+    },
     {
       "version": "0.3.1-test143",
       "date": "2026-12-17",
@@ -496,18 +508,6 @@
         "en": [
           "Bilžu apvienošanas gaita redzama statusa joslā apakšā: “Apvieno bildes: sīktēli N no M (X%)”; beigās — paziņojums. Apvienošana turpinās arī pēc programmas pārstartēšanas.",
           "Shutterstock tagad sarkana, Depositphotos — oranža."
-        ]
-      }
-    },
-    {
-      "version": "0.3.1-test104",
-      "date": "2026-11-21",
-      "notes": {
-        "lv": [
-          "Apvienot visas: beigās programma pārbauda, vai no Microstockr ielasītie sīktēlu nospiedumi sakrīt ar Analītiķa nospiedumiem (bildēm, kurām ir abi). Ja sakrīt — Microstockr nospiedumi tiek lietoti kopā ar mūsējiem (arī bildēm, kuru sīktēlu vairs nevar lejupielādēt). Rezultāts — žurnālā un iestatījumos zem pogām."
-        ],
-        "en": [
-          "Apvienot visas: beigās programma pārbauda, vai no Microstockr ielasītie sīktēlu nospiedumi sakrīt ar Analītiķa nospiedumiem (bildēm, kurām ir abi). Ja sakrīt — Microstockr nospiedumi tiek lietoti kopā ar mūsējiem (arī bildēm, kuru sīktēlu vairs nevar lejupielādēt). Rezultāts — žurnālā un iestatījumos zem pogām."
         ]
       }
     }
