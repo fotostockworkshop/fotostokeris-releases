@@ -1,20 +1,32 @@
 {
   "test": {
-    "version": "0.3.1-test144",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test144.zip",
-    "sha256": "a786f668e294cae55284cd8cda77c6b806b4497b4c74481cb887c01a35ce5263",
-    "size": 11061077,
+    "version": "0.3.1-test145",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test145.zip",
+    "sha256": "097172d7b818f9f80b864a360435e87d3e912a8ba4e16b19440e4fb0917d38ab",
+    "size": 11061621,
     "date": "2026-12-18",
     "notes": {
       "lv": [
-        "Pārskata summas skaidrojumā (“No kā sastāv Pārskata summa”) un “Citi ienākumi” sarakstā Shutterstock earning pools vairs netiek skaitīti divreiz (Microstockr imports + pašu nolasītie, 2022–2025 ~$294) — “nesakrīt” tagad rāda tikai īsto starpību. Pati Pārskata summa nemainās."
+        "Labots test144: arī pašā panelī “No kā sastāv Pārskata summa” Shutterstock earning pools vairs netiek skaitīti divreiz (test144 to izlaboja tikai “Citi ienākumi” sarakstā)."
       ],
       "en": [
-        "Pārskata summas skaidrojumā (“No kā sastāv Pārskata summa”) un “Citi ienākumi” sarakstā Shutterstock earning pools vairs netiek skaitīti divreiz (Microstockr imports + pašu nolasītie, 2022–2025 ~$294) — “nesakrīt” tagad rāda tikai īsto starpību. Pati Pārskata summa nemainās."
+        "Labots test144: arī pašā panelī “No kā sastāv Pārskata summa” Shutterstock earning pools vairs netiek skaitīti divreiz (test144 to izlaboja tikai “Citi ienākumi” sarakstā)."
       ]
     }
   },
   "history": [
+    {
+      "version": "0.3.1-test145",
+      "date": "2026-12-18",
+      "notes": {
+        "lv": [
+          "Labots test144: arī pašā panelī “No kā sastāv Pārskata summa” Shutterstock earning pools vairs netiek skaitīti divreiz (test144 to izlaboja tikai “Citi ienākumi” sarakstā)."
+        ],
+        "en": [
+          "Labots test144: arī pašā panelī “No kā sastāv Pārskata summa” Shutterstock earning pools vairs netiek skaitīti divreiz (test144 to izlaboja tikai “Citi ienākumi” sarakstā)."
+        ]
+      }
+    },
     {
       "version": "0.3.1-test144",
       "date": "2026-12-18",
@@ -494,20 +506,6 @@
         "en": [
           "Apvienot visas vairs neapstājas pusceļā (pie tevis — 11 145 no 20 649): bildēm, kurām jau bija iesniegumu statusu sīktēla nospiedums, programma to rēķināja vēlreiz un uzskatīja, ka darba vairs nav. Tagad der jebkurš tās pašas bildes nospiedums, un apvienošana turpinās līdz galam (gaita — statusa joslā).",
           "Iestatījumos redzams arī, cik sīktēlus nevarēja nolasīt."
-        ]
-      }
-    },
-    {
-      "version": "0.3.1-test105",
-      "date": "2026-11-21",
-      "notes": {
-        "lv": [
-          "Bilžu apvienošanas gaita redzama statusa joslā apakšā: “Apvieno bildes: sīktēli N no M (X%)”; beigās — paziņojums. Apvienošana turpinās arī pēc programmas pārstartēšanas.",
-          "Shutterstock tagad sarkana, Depositphotos — oranža."
-        ],
-        "en": [
-          "Bilžu apvienošanas gaita redzama statusa joslā apakšā: “Apvieno bildes: sīktēli N no M (X%)”; beigās — paziņojums. Apvienošana turpinās arī pēc programmas pārstartēšanas.",
-          "Shutterstock tagad sarkana, Depositphotos — oranža."
         ]
       }
     }
