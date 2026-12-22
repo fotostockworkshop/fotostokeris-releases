@@ -1,20 +1,36 @@
 {
   "test": {
-    "version": "0.3.1-test145",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test145.zip",
-    "sha256": "097172d7b818f9f80b864a360435e87d3e912a8ba4e16b19440e4fb0917d38ab",
-    "size": 11061621,
-    "date": "2026-12-18",
+    "version": "0.3.1-test146",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test146.zip",
+    "sha256": "193d44b59668f1711663631a0727527d0e4938b4378dc672b44e9b226f995b8f",
+    "size": 11065618,
+    "date": "2026-12-22",
     "notes": {
       "lv": [
-        "Labots test144: arī pašā panelī “No kā sastāv Pārskata summa” Shutterstock earning pools vairs netiek skaitīti divreiz (test144 to izlaboja tikai “Citi ienākumi” sarakstā)."
+        "Dreamstime: bilžu statusi (\"Manas bildes aģentūrās\") atkal nolasās. Kopš 15.12. Dreamstime fonā atsaka augšupielādes lapas (\"Please reopen Upload to continue\"), tāpēc programma tās tagad atver Dreamstime logā kā parastu lapu un nolasa redzamo.",
+        "Dreamstime: ja Dreamstime uz brīdi atsaka ienākumu lapu (HTTP 403), lai gan esi ielogojies, programma vairs nemēģina ielogoties — mēģina vēlreiz pēc 5 s vai nākamajā atjaunošanā."
       ],
       "en": [
-        "Labots test144: arī pašā panelī “No kā sastāv Pārskata summa” Shutterstock earning pools vairs netiek skaitīti divreiz (test144 to izlaboja tikai “Citi ienākumi” sarakstā)."
+        "Dreamstime: bilžu statusi (\"Manas bildes aģentūrās\") atkal nolasās. Kopš 15.12. Dreamstime fonā atsaka augšupielādes lapas (\"Please reopen Upload to continue\"), tāpēc programma tās tagad atver Dreamstime logā kā parastu lapu un nolasa redzamo.",
+        "Dreamstime: ja Dreamstime uz brīdi atsaka ienākumu lapu (HTTP 403), lai gan esi ielogojies, programma vairs nemēģina ielogoties — mēģina vēlreiz pēc 5 s vai nākamajā atjaunošanā."
       ]
     }
   },
   "history": [
+    {
+      "version": "0.3.1-test146",
+      "date": "2026-12-22",
+      "notes": {
+        "lv": [
+          "Dreamstime: bilžu statusi (\"Manas bildes aģentūrās\") atkal nolasās. Kopš 15.12. Dreamstime fonā atsaka augšupielādes lapas (\"Please reopen Upload to continue\"), tāpēc programma tās tagad atver Dreamstime logā kā parastu lapu un nolasa redzamo.",
+          "Dreamstime: ja Dreamstime uz brīdi atsaka ienākumu lapu (HTTP 403), lai gan esi ielogojies, programma vairs nemēģina ielogoties — mēģina vēlreiz pēc 5 s vai nākamajā atjaunošanā."
+        ],
+        "en": [
+          "Dreamstime: bilžu statusi (\"Manas bildes aģentūrās\") atkal nolasās. Kopš 15.12. Dreamstime fonā atsaka augšupielādes lapas (\"Please reopen Upload to continue\"), tāpēc programma tās tagad atver Dreamstime logā kā parastu lapu un nolasa redzamo.",
+          "Dreamstime: ja Dreamstime uz brīdi atsaka ienākumu lapu (HTTP 403), lai gan esi ielogojies, programma vairs nemēģina ielogoties — mēģina vēlreiz pēc 5 s vai nākamajā atjaunošanā."
+        ]
+      }
+    },
     {
       "version": "0.3.1-test145",
       "date": "2026-12-18",
@@ -492,20 +508,6 @@
         ],
         "en": [
           "Bildes detaļās “Apvienotās bildes” un “Atrast tādu pašu” sīktēli vairs nav pelēki kvadrāti — tiek lietoti tie paši rezerves sīktēli kā kartītēs (Shutterstock, Adobe u.c. sīktēlu adreses mēdz neatvērties tieši)."
-        ]
-      }
-    },
-    {
-      "version": "0.3.1-test106",
-      "date": "2026-11-21",
-      "notes": {
-        "lv": [
-          "Apvienot visas vairs neapstājas pusceļā (pie tevis — 11 145 no 20 649): bildēm, kurām jau bija iesniegumu statusu sīktēla nospiedums, programma to rēķināja vēlreiz un uzskatīja, ka darba vairs nav. Tagad der jebkurš tās pašas bildes nospiedums, un apvienošana turpinās līdz galam (gaita — statusa joslā).",
-          "Iestatījumos redzams arī, cik sīktēlus nevarēja nolasīt."
-        ],
-        "en": [
-          "Apvienot visas vairs neapstājas pusceļā (pie tevis — 11 145 no 20 649): bildēm, kurām jau bija iesniegumu statusu sīktēla nospiedums, programma to rēķināja vēlreiz un uzskatīja, ka darba vairs nav. Tagad der jebkurš tās pašas bildes nospiedums, un apvienošana turpinās līdz galam (gaita — statusa joslā).",
-          "Iestatījumos redzams arī, cik sīktēlus nevarēja nolasīt."
         ]
       }
     }
