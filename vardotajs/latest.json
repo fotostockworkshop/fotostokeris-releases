@@ -1,20 +1,40 @@
 {
   "test": {
-    "version": "0.9.0-test32",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/vardotajs/vardotajs-0.9.0-test32.zip",
-    "sha256": "d51c6facbd68ce5dd1a38fb7da672a5ec4ea31a79719ebdda3f0c30f3fcc847c",
-    "size": 10205909,
-    "date": "2026-12-16",
+    "version": "0.9.0-test33",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/vardotajs/vardotajs-0.9.0-test33.zip",
+    "sha256": "695517382dfbea7b51ffa9754191b19ce16bdcd0a3bdd8aea9cc106421da1a19",
+    "size": 10209881,
+    "date": "2026-12-23",
     "notes": {
       "lv": [
-        "Starp vārdiem vairs nekad nav divu atstarpju (virsraksts, apraksts, atslēgvārdi, ED piebilde); darba datorā vienreiz izlabotas arī NAS sūtījumu bildes"
+        "ED sākumā parastā defise “-” (nevis “–”, ko aģentūra izmeta un palika divas atstarpes); darba datorā vienreiz izlabotas NAS vēl neiesniegtās bildes",
+        "AI riska paskaidrojumi vienmēr tavā valodā",
+        "Labota kļūda “S.form.touched” pēc labošanas / saglabāšanas"
       ],
       "en": [
-        "Starp vārdiem vairs nekad nav divu atstarpju (virsraksts, apraksts, atslēgvārdi, ED piebilde); darba datorā vienreiz izlabotas arī NAS sūtījumu bildes"
+        "ED sākumā parastā defise “-” (nevis “–”, ko aģentūra izmeta un palika divas atstarpes); darba datorā vienreiz izlabotas NAS vēl neiesniegtās bildes",
+        "AI riska paskaidrojumi vienmēr tavā valodā",
+        "Labota kļūda “S.form.touched” pēc labošanas / saglabāšanas"
       ]
     }
   },
   "history": [
+    {
+      "version": "0.9.0-test33",
+      "date": "2026-12-23",
+      "notes": {
+        "lv": [
+          "ED sākumā parastā defise “-” (nevis “–”, ko aģentūra izmeta un palika divas atstarpes); darba datorā vienreiz izlabotas NAS vēl neiesniegtās bildes",
+          "AI riska paskaidrojumi vienmēr tavā valodā",
+          "Labota kļūda “S.form.touched” pēc labošanas / saglabāšanas"
+        ],
+        "en": [
+          "ED sākumā parastā defise “-” (nevis “–”, ko aģentūra izmeta un palika divas atstarpes); darba datorā vienreiz izlabotas NAS vēl neiesniegtās bildes",
+          "AI riska paskaidrojumi vienmēr tavā valodā",
+          "Labota kļūda “S.form.touched” pēc labošanas / saglabāšanas"
+        ]
+      }
+    },
     {
       "version": "0.9.0-test32",
       "date": "2026-12-16",
