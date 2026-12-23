@@ -1,22 +1,32 @@
 {
   "test": {
-    "version": "0.3.1-test146",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test146.zip",
-    "sha256": "193d44b59668f1711663631a0727527d0e4938b4378dc672b44e9b226f995b8f",
-    "size": 11065618,
-    "date": "2026-12-22",
+    "version": "0.3.1-test147",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test147.zip",
+    "sha256": "d673e2e99248c277f0790d07ff5a67c9251fc717ac33d6c9e90b53cae653b5e0",
+    "size": 11066991,
+    "date": "2026-12-23",
     "notes": {
       "lv": [
-        "Dreamstime: bilžu statusi (\"Manas bildes aģentūrās\") atkal nolasās. Kopš 15.12. Dreamstime fonā atsaka augšupielādes lapas (\"Please reopen Upload to continue\"), tāpēc programma tās tagad atver Dreamstime logā kā parastu lapu un nolasa redzamo.",
-        "Dreamstime: ja Dreamstime uz brīdi atsaka ienākumu lapu (HTTP 403), lai gan esi ielogojies, programma vairs nemēģina ielogoties — mēģina vēlreiz pēc 5 s vai nākamajā atjaunošanā."
+        "Ja aģentūras lapa logā neielādējas (Chromium kļūdas lapa, piem. Ingram 23.12.), programma to divreiz pārlādē un tad parāda logu tev, nevis klusi beidz kā \"sveša lapa\"."
       ],
       "en": [
-        "Dreamstime: bilžu statusi (\"Manas bildes aģentūrās\") atkal nolasās. Kopš 15.12. Dreamstime fonā atsaka augšupielādes lapas (\"Please reopen Upload to continue\"), tāpēc programma tās tagad atver Dreamstime logā kā parastu lapu un nolasa redzamo.",
-        "Dreamstime: ja Dreamstime uz brīdi atsaka ienākumu lapu (HTTP 403), lai gan esi ielogojies, programma vairs nemēģina ielogoties — mēģina vēlreiz pēc 5 s vai nākamajā atjaunošanā."
+        "Ja aģentūras lapa logā neielādējas (Chromium kļūdas lapa, piem. Ingram 23.12.), programma to divreiz pārlādē un tad parāda logu tev, nevis klusi beidz kā \"sveša lapa\"."
       ]
     }
   },
   "history": [
+    {
+      "version": "0.3.1-test147",
+      "date": "2026-12-23",
+      "notes": {
+        "lv": [
+          "Ja aģentūras lapa logā neielādējas (Chromium kļūdas lapa, piem. Ingram 23.12.), programma to divreiz pārlādē un tad parāda logu tev, nevis klusi beidz kā \"sveša lapa\"."
+        ],
+        "en": [
+          "Ja aģentūras lapa logā neielādējas (Chromium kļūdas lapa, piem. Ingram 23.12.), programma to divreiz pārlādē un tad parāda logu tev, nevis klusi beidz kā \"sveša lapa\"."
+        ]
+      }
+    },
     {
       "version": "0.3.1-test146",
       "date": "2026-12-22",
@@ -496,18 +506,6 @@
         ],
         "en": [
           "Apvienot visas: žurnālā redzama katra kārta (cik bilžu, jauni nospiedumi, cik sasaistīts katrā solī), statusa joslā — arī salīdzināšanas posms."
-        ]
-      }
-    },
-    {
-      "version": "0.3.1-test107",
-      "date": "2026-11-22",
-      "notes": {
-        "lv": [
-          "Bildes detaļās “Apvienotās bildes” un “Atrast tādu pašu” sīktēli vairs nav pelēki kvadrāti — tiek lietoti tie paši rezerves sīktēli kā kartītēs (Shutterstock, Adobe u.c. sīktēlu adreses mēdz neatvērties tieši)."
-        ],
-        "en": [
-          "Bildes detaļās “Apvienotās bildes” un “Atrast tādu pašu” sīktēli vairs nav pelēki kvadrāti — tiek lietoti tie paši rezerves sīktēli kā kartītēs (Shutterstock, Adobe u.c. sīktēlu adreses mēdz neatvērties tieši)."
         ]
       }
     }
