@@ -1,24 +1,36 @@
 {
   "test": {
-    "version": "0.3.1-test148",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test148.zip",
-    "sha256": "170eedfe8a17bf0e3e7b9a47f59c86fcdf7361f10446289ddb807c4770ecabad",
-    "size": 11070718,
-    "date": "2026-12-31",
+    "version": "0.3.1-test149",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test149.zip",
+    "sha256": "c82ed72dcb92eeaa2b94e559c752833361697ba3e6e22e55870527e9771f5168",
+    "size": 11055922,
+    "date": "2027-01-01",
     "notes": {
       "lv": [
-        "Mac: Pond5 un Dreamstime tagad atver ar Safari dzinēju (kā Shutterstock), nevis iebūvēto Chromium — tām vairs nevajadzētu katru reizi prasīt cilvēka pārbaudi. Pirmajā reizē, iespējams, jāielogojas vienreiz.",
-        "Ja automātiskajā atjaunošanā aģentūra prasa cilvēka pārbaudi un 3 minūtēs tā netiek izieta, šo aģentūru izlaiž, un pārējās turpina (agrāk visa atjaunošana gaidīja).",
-        "Dreamstime: ja \"Under review\" lapā redzams \"Try again\", to pārlādē; ja nelīdz — statusus \"pārbaudē\" šoreiz nemaina."
+        "Pieprasīta izmaksa vairs nevar “pazust”: no pieprasīšanas līdz saņemšanai tā redzama gan “Neizmaksāts”, gan prognozē — arī tad, ja aģentūras izmaksu sarakstā tā vēl neparādās vai programma aģentūru sen nebija nolasījusi (31.12. pieprasītā Adobe izmaksa). Kamēr nauda nav saņemta, izmaksu sarakstu pārbauda katru dienu.",
+        "Izmaksu atgādinājumu sūtīšana e-pastā izņemta pavisam; atgādinājums programmā paliek. No “Pieslēgumiem” izņemta Ollama."
       ],
       "en": [
-        "Mac: Pond5 un Dreamstime tagad atver ar Safari dzinēju (kā Shutterstock), nevis iebūvēto Chromium — tām vairs nevajadzētu katru reizi prasīt cilvēka pārbaudi. Pirmajā reizē, iespējams, jāielogojas vienreiz.",
-        "Ja automātiskajā atjaunošanā aģentūra prasa cilvēka pārbaudi un 3 minūtēs tā netiek izieta, šo aģentūru izlaiž, un pārējās turpina (agrāk visa atjaunošana gaidīja).",
-        "Dreamstime: ja \"Under review\" lapā redzams \"Try again\", to pārlādē; ja nelīdz — statusus \"pārbaudē\" šoreiz nemaina."
+        "Pieprasīta izmaksa vairs nevar “pazust”: no pieprasīšanas līdz saņemšanai tā redzama gan “Neizmaksāts”, gan prognozē — arī tad, ja aģentūras izmaksu sarakstā tā vēl neparādās vai programma aģentūru sen nebija nolasījusi (31.12. pieprasītā Adobe izmaksa). Kamēr nauda nav saņemta, izmaksu sarakstu pārbauda katru dienu.",
+        "Izmaksu atgādinājumu sūtīšana e-pastā izņemta pavisam; atgādinājums programmā paliek. No “Pieslēgumiem” izņemta Ollama."
       ]
     }
   },
   "history": [
+    {
+      "version": "0.3.1-test149",
+      "date": "2027-01-01",
+      "notes": {
+        "lv": [
+          "Pieprasīta izmaksa vairs nevar “pazust”: no pieprasīšanas līdz saņemšanai tā redzama gan “Neizmaksāts”, gan prognozē — arī tad, ja aģentūras izmaksu sarakstā tā vēl neparādās vai programma aģentūru sen nebija nolasījusi (31.12. pieprasītā Adobe izmaksa). Kamēr nauda nav saņemta, izmaksu sarakstu pārbauda katru dienu.",
+          "Izmaksu atgādinājumu sūtīšana e-pastā izņemta pavisam; atgādinājums programmā paliek. No “Pieslēgumiem” izņemta Ollama."
+        ],
+        "en": [
+          "Pieprasīta izmaksa vairs nevar “pazust”: no pieprasīšanas līdz saņemšanai tā redzama gan “Neizmaksāts”, gan prognozē — arī tad, ja aģentūras izmaksu sarakstā tā vēl neparādās vai programma aģentūru sen nebija nolasījusi (31.12. pieprasītā Adobe izmaksa). Kamēr nauda nav saņemta, izmaksu sarakstu pārbauda katru dienu.",
+          "Izmaksu atgādinājumu sūtīšana e-pastā izņemta pavisam; atgādinājums programmā paliek. No “Pieslēgumiem” izņemta Ollama."
+        ]
+      }
+    },
     {
       "version": "0.3.1-test148",
       "date": "2026-12-31",
@@ -502,18 +514,6 @@
         ],
         "en": [
           "Bilžu apvienošana: ja attēlu bibliotēka (Pillow) bija uzstādīta nepareizam procesoram (Apple M pret Intel), programma to pārinstalē pareizi un tad sāk salīdzināšanu."
-        ]
-      }
-    },
-    {
-      "version": "0.3.1-test109",
-      "date": "2026-11-22",
-      "notes": {
-        "lv": [
-          "Bilžu apvienošana pēc izskata tagad strādā arī datoros, kur trūka attēlu bibliotēkas (Pillow): programma to uzstāda pati, un sīktēlus, kurus agrāk “nevarēja nolasīt”, apstrādā no jauna. Gaita — statusa joslā."
-        ],
-        "en": [
-          "Bilžu apvienošana pēc izskata tagad strādā arī datoros, kur trūka attēlu bibliotēkas (Pillow): programma to uzstāda pati, un sīktēlus, kurus agrāk “nevarēja nolasīt”, apstrādā no jauna. Gaita — statusa joslā."
         ]
       }
     }
