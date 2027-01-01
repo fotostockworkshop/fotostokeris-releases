@@ -1,22 +1,32 @@
 {
   "test": {
-    "version": "0.3.1-test149",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test149.zip",
-    "sha256": "c82ed72dcb92eeaa2b94e559c752833361697ba3e6e22e55870527e9771f5168",
-    "size": 11055922,
+    "version": "0.3.1-test150",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/analitikis/analitikis-0.3.1-test150.zip",
+    "sha256": "05531585f566b95da9541d514e98b7bbb74e359fd6e6b60b429f0e89fdd59edd",
+    "size": 11057014,
     "date": "2027-01-01",
     "notes": {
       "lv": [
-        "Pieprasīta izmaksa vairs nevar “pazust”: no pieprasīšanas līdz saņemšanai tā redzama gan “Neizmaksāts”, gan prognozē — arī tad, ja aģentūras izmaksu sarakstā tā vēl neparādās vai programma aģentūru sen nebija nolasījusi (31.12. pieprasītā Adobe izmaksa). Kamēr nauda nav saņemta, izmaksu sarakstu pārbauda katru dienu.",
-        "Izmaksu atgādinājumu sūtīšana e-pastā izņemta pavisam; atgādinājums programmā paliek. No “Pieslēgumiem” izņemta Ollama."
+        "Izmaksas pa aģentūrām: ja izmaksa jau pieprasīta, līdz naudas saņemšanai redzams “Pieprasīts DD.MM.” un “gaida izmaksu”, nevis “Jāpieprasa” un “var izmaksāt”."
       ],
       "en": [
-        "Pieprasīta izmaksa vairs nevar “pazust”: no pieprasīšanas līdz saņemšanai tā redzama gan “Neizmaksāts”, gan prognozē — arī tad, ja aģentūras izmaksu sarakstā tā vēl neparādās vai programma aģentūru sen nebija nolasījusi (31.12. pieprasītā Adobe izmaksa). Kamēr nauda nav saņemta, izmaksu sarakstu pārbauda katru dienu.",
-        "Izmaksu atgādinājumu sūtīšana e-pastā izņemta pavisam; atgādinājums programmā paliek. No “Pieslēgumiem” izņemta Ollama."
+        "Izmaksas pa aģentūrām: ja izmaksa jau pieprasīta, līdz naudas saņemšanai redzams “Pieprasīts DD.MM.” un “gaida izmaksu”, nevis “Jāpieprasa” un “var izmaksāt”."
       ]
     }
   },
   "history": [
+    {
+      "version": "0.3.1-test150",
+      "date": "2027-01-01",
+      "notes": {
+        "lv": [
+          "Izmaksas pa aģentūrām: ja izmaksa jau pieprasīta, līdz naudas saņemšanai redzams “Pieprasīts DD.MM.” un “gaida izmaksu”, nevis “Jāpieprasa” un “var izmaksāt”."
+        ],
+        "en": [
+          "Izmaksas pa aģentūrām: ja izmaksa jau pieprasīta, līdz naudas saņemšanai redzams “Pieprasīts DD.MM.” un “gaida izmaksu”, nevis “Jāpieprasa” un “var izmaksāt”."
+        ]
+      }
+    },
     {
       "version": "0.3.1-test149",
       "date": "2027-01-01",
@@ -502,18 +512,6 @@
         ],
         "en": [
           "Apvienot visas: paziņojums “paveikts” vairs neparādās pusceļā — indikators statusa joslā paliek līdz īstajām beigām."
-        ]
-      }
-    },
-    {
-      "version": "0.3.1-test110",
-      "date": "2026-11-22",
-      "notes": {
-        "lv": [
-          "Bilžu apvienošana: ja attēlu bibliotēka (Pillow) bija uzstādīta nepareizam procesoram (Apple M pret Intel), programma to pārinstalē pareizi un tad sāk salīdzināšanu."
-        ],
-        "en": [
-          "Bilžu apvienošana: ja attēlu bibliotēka (Pillow) bija uzstādīta nepareizam procesoram (Apple M pret Intel), programma to pārinstalē pareizi un tad sāk salīdzināšanu."
         ]
       }
     }
