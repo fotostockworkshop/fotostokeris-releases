@@ -1,22 +1,56 @@
 {
   "test": {
-    "version": "0.1.0-test52",
-    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/tirgotajs/tirgotajs-0.1.0-test52.zip",
-    "sha256": "e5a0299b757857a6787ceda951a80fa6d97adfb597ef3aeacbcde2d820e991cf",
-    "size": 6917205,
-    "date": "2026-12-10",
+    "version": "0.1.0-test53",
+    "url": "https://raw.githubusercontent.com/fotostockworkshop/fotostokeris-releases/main/tirgotajs/tirgotajs-0.1.0-test53.zip",
+    "sha256": "504dc58b31e146cb0f795751d0c0f57e562dfb4cc2fdc476ade976bf7932b13c",
+    "size": 6937589,
+    "date": "2027-01-02",
     "notes": {
       "lv": [
-        "Tukšās NAS sūtījumu mapes (arī tukšas RF/ED apakšmapes un gada mapes) dežūras dators dzēš pats kopā ar Vārdotāja manifestu — tikai, ja nav palicis neviens bildes, RAW, xmp vai cits fails.",
-        "Manifesta kopija paliek Google un Tirgotāja datu mapē; komplektu joprojām var atgriezt uz NAS."
+        "Jauna poga Plānā \"Atkārtot neizdevušās\": nosūta tikai neizdevušajām aģentūrām un tikai bildes, kas vēl nav aizgājušas.",
+        "Savienojuma kļūdai sūtīšanu pats atkārto nākamajās naktīs, līdz 3 reizēm; tad brīdinājums Plānā. Nepareizai parolei neatkārto. Vecās neveiksmes pats neaiztiek.",
+        "Pie neizdevušās aģentūras poga \"Jau nosūtīts manuāli\": šīs bildes tai vairs nesūta.",
+        "Labots: komplekts skaitījās nosūtīts, lai gan nekas nebija aizgājis (trūka mapes, failu vai paroles).",
+        "Ja komplekta mapes nav šajā datorā, redzams \"Pārbaudi OneDrive → Choose folders\".",
+        "Atceltu komplektu tukšās mapes OneDrive dzēš atkārtoti, tikai ja tajās nav neviena faila.",
+        "Labots: atcelti komplekti vairs neskaitās Analītiķa \"Manas bildes aģentūrās\"."
       ],
       "en": [
-        "Tukšās NAS sūtījumu mapes (arī tukšas RF/ED apakšmapes un gada mapes) dežūras dators dzēš pats kopā ar Vārdotāja manifestu — tikai, ja nav palicis neviens bildes, RAW, xmp vai cits fails.",
-        "Manifesta kopija paliek Google un Tirgotāja datu mapē; komplektu joprojām var atgriezt uz NAS."
+        "Jauna poga Plānā \"Atkārtot neizdevušās\": nosūta tikai neizdevušajām aģentūrām un tikai bildes, kas vēl nav aizgājušas.",
+        "Savienojuma kļūdai sūtīšanu pats atkārto nākamajās naktīs, līdz 3 reizēm; tad brīdinājums Plānā. Nepareizai parolei neatkārto. Vecās neveiksmes pats neaiztiek.",
+        "Pie neizdevušās aģentūras poga \"Jau nosūtīts manuāli\": šīs bildes tai vairs nesūta.",
+        "Labots: komplekts skaitījās nosūtīts, lai gan nekas nebija aizgājis (trūka mapes, failu vai paroles).",
+        "Ja komplekta mapes nav šajā datorā, redzams \"Pārbaudi OneDrive → Choose folders\".",
+        "Atceltu komplektu tukšās mapes OneDrive dzēš atkārtoti, tikai ja tajās nav neviena faila.",
+        "Labots: atcelti komplekti vairs neskaitās Analītiķa \"Manas bildes aģentūrās\"."
       ]
     }
   },
   "history": [
+    {
+      "version": "0.1.0-test53",
+      "date": "2027-01-02",
+      "notes": {
+        "lv": [
+          "Jauna poga Plānā \"Atkārtot neizdevušās\": nosūta tikai neizdevušajām aģentūrām un tikai bildes, kas vēl nav aizgājušas.",
+          "Savienojuma kļūdai sūtīšanu pats atkārto nākamajās naktīs, līdz 3 reizēm; tad brīdinājums Plānā. Nepareizai parolei neatkārto. Vecās neveiksmes pats neaiztiek.",
+          "Pie neizdevušās aģentūras poga \"Jau nosūtīts manuāli\": šīs bildes tai vairs nesūta.",
+          "Labots: komplekts skaitījās nosūtīts, lai gan nekas nebija aizgājis (trūka mapes, failu vai paroles).",
+          "Ja komplekta mapes nav šajā datorā, redzams \"Pārbaudi OneDrive → Choose folders\".",
+          "Atceltu komplektu tukšās mapes OneDrive dzēš atkārtoti, tikai ja tajās nav neviena faila.",
+          "Labots: atcelti komplekti vairs neskaitās Analītiķa \"Manas bildes aģentūrās\"."
+        ],
+        "en": [
+          "Jauna poga Plānā \"Atkārtot neizdevušās\": nosūta tikai neizdevušajām aģentūrām un tikai bildes, kas vēl nav aizgājušas.",
+          "Savienojuma kļūdai sūtīšanu pats atkārto nākamajās naktīs, līdz 3 reizēm; tad brīdinājums Plānā. Nepareizai parolei neatkārto. Vecās neveiksmes pats neaiztiek.",
+          "Pie neizdevušās aģentūras poga \"Jau nosūtīts manuāli\": šīs bildes tai vairs nesūta.",
+          "Labots: komplekts skaitījās nosūtīts, lai gan nekas nebija aizgājis (trūka mapes, failu vai paroles).",
+          "Ja komplekta mapes nav šajā datorā, redzams \"Pārbaudi OneDrive → Choose folders\".",
+          "Atceltu komplektu tukšās mapes OneDrive dzēš atkārtoti, tikai ja tajās nav neviena faila.",
+          "Labots: atcelti komplekti vairs neskaitās Analītiķa \"Manas bildes aģentūrās\"."
+        ]
+      }
+    },
     {
       "version": "0.1.0-test52",
       "date": "2026-12-10",
@@ -570,20 +604,6 @@
         ],
         "en": [
           "Labots: otrā datorā pārvietots komplekts rādījās \"vēl gatavo mapē\", ja \"Komplektu mape\" iestatīta citādi — mapi atrod pēc komplekta manifesta."
-        ]
-      }
-    },
-    {
-      "version": "0.1.0-test13",
-      "date": "2026-11-05",
-      "notes": {
-        "lv": [
-          "Jauna cilne \"Atlasīt pašam\": režģis ar izmēra slīdni, filtri, liela bilde (dubultklikšķis/atstarpe), ≈ gandrīz vienādās, \"Izveidot komplektu\" / \"Pievienot komplektam\".",
-          "Komplekta ieteikumā — liela bilde ar dubultklikšķi."
-        ],
-        "en": [
-          "Jauna cilne \"Atlasīt pašam\": režģis ar izmēra slīdni, filtri, liela bilde (dubultklikšķis/atstarpe), ≈ gandrīz vienādās, \"Izveidot komplektu\" / \"Pievienot komplektam\".",
-          "Komplekta ieteikumā — liela bilde ar dubultklikšķi."
         ]
       }
     }
